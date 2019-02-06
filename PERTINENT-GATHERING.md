@@ -16,7 +16,7 @@ The coin operated shoe polishing machine is used to polish your shoe within a sh
 During the design of this machine we have taken a consideration that it should be more efficient than manual operation and should reduce the difficulty exists in the conventional one. The machine uses a coin operated metal sensor for sensing, motor and shaft for rotation. This simple mechanism is only used for polishing the shoe. During the design we came through some difficulties that when the users are using this machine they have to give their body support because in one leg person can’t stand. The next is that every time user have move their feet back and forth which put some stress on person. If there is a case of coin operation machine then people are also using any metal in place of a coin since the device is a metal sensing device. Therefore a tremendous modification is required in this area of design which increase the advancement of the technology.
 
 
-### 2. Sensors Equipped Shoe Polishing Machine.
+###  2. Sensors Equipped Shoe Polishing Machine.
 
 ![shoe-sole-cleaner-250x250](https://user-images.githubusercontent.com/47130843/52332223-0c962f80-2a20-11e9-9de7-e8b996cfa7c2.jpg)
 
@@ -165,9 +165,13 @@ conclude from the above that the usage of shoe sole cleaning with polishing mach
 
 A infrared sensor is an electronic device, that emits in order to sense some aspects of the surroundings. An IR sensor can measure the heat of an object as well as detects the motion. These types  of sensors measures only infrared radiation, rather than emitting it that is called as a passive IR sensor. Usually in the infrared spectrum, all the objects radiate some form of thermal radiations. These types of radiations are   invisible to our eyes,  that can be detected by an infrared sensor. The emitter is simply an IR LED and the detector is simply an IR photodiode which is sensitive to IR light of the same wavelength as that emitted by the IR LED. When IR light falls on the photodiode, The resistances and these output voltages, change in proportion to the magnitude of the IR light received.
 
+![](https://5.imimg.com/data5/LX/JQ/MY-6870535/obstacle-avoidance-sensor-500x500.jpg)
+
 ###2]AURDINO MEGA:
 
 Aurdino  is an open-source electronics platform based on easy-to-use hardware and software. Aurdino  boards are able to read inputs - light on a sensor, a finger on a button, or a Twitter message - and turn it into an output - activating a motor, turning on an LED, publishing something online. You can tell your board what to do by sending a set of instructions to the microcontroller on the board. To do so you use the Aurdino programming language (based on Wiring), and the Arduino Software (IDE) , based on Processing.
+
+![](https://store-cdn.arduino.cc/usa/catalog/product/cache/1/image/520x330/604a3538c15e081937dbfbd20aa60aad/a/0/a000067_featured_1_.jpg)
 
 ### 3] STEPPER MOTOR 28BYJ48:
 
@@ -175,11 +179,14 @@ A stepper motor divides a full rotation in multiple steps. As a result, a steppe
 
 The 28BYJ-48 is a very cheap stepper motor that often comes with a ULN2003A driver board. Luckily, the Arduino platform has already a built-in stepper library that allows us to control the 28BYJ-48 stepper motor with the ULN2003A driver board. In this tutorial, it is shown how to control the 28BYJ-48 with an Aurdino Uno.
 
+![](https://cdn.sparkfun.com//assets/parts/1/1/0/6/7/13656-01.jpg)
+
 ### 4] DC MOTOR:
 
 A DC motor is any of a class of rotary electrical machines that converts direct current electrical energy into mechanical energy. The most common types rely on the forces produced by magnetic fields. Nearly all types of DC motors have some internal mechanism, either electromechanical or electronic , to periodically change the direction of current flow in part of the motor.
 
 DC motors were the first type widely used, since they could be powered from existing direct-current lighting power distribution systems. A DC motor's speed can be controlled over a wide range, using either a variable supply voltage or by changing the strength of current in its field windings. Small DC motors are used in tools, toys, and appliances. The motor can operate on direct current but is a lightweight brushed motor used for portable power tools and appliances. Larger DC motors are used in propulsion of electric vehicles, elevator and hoists, or in drives for steel rolling mills. The advent of power electronics has made replacement of DC motors with ac motors possible in many applications.
+https://4.imimg.com/data4/LW/QD/MY-125053/dc-motor-500x500.jpg
 
 ### 4] 2CHANNEL RELAY:
 
