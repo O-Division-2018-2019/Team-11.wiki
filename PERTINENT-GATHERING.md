@@ -237,3 +237,7 @@ A resistor is a passive two-terminal electrical component that implements electr
 |12   |adapter        |modifies power or signal attributes|  
 |13   |7805 IC        |gives constant and steady voltage output|
 |14   |Resistor box   |lowers the flow of current  |
+
+calculate cost estimation for existing solution
+
+approximate cost estimation for the existing solution is Rs.5000.which includes the cost of all the components and building materials used for the machine.the cost of all the components required for the machine is around Rs.2120 and Rs.2880 on the other materials and making of the machine.
