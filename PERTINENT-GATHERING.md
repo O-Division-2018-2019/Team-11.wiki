@@ -250,3 +250,66 @@ Wire Number	Wire Colour	Description
 2	Red	Powers the motor typically +5V is used
 3	Orange	PWM signal is given in through this wire to drive the motor
 
+![](https://components101.com/sites/default/files/component_pin/Servo-Motor-Wires.png)
+
+Most of the hobby Servo motors operates from 4.8V to 6.5V, the higher the voltage higher the torque we can achieve, but most commonly they are operated at +5V.  Almost all hobby servo motors can rotate only from 0° to 180° due to their gear arrangement so make sure you project can live with the half circle if no, you can prefer for a 0° to 360° motor or modify the motor to make a full circle. The gears in the motors are easily subjected to wear and tear, so if your application requires stronger and long running motors you can go with metal gears or just stick with normal plastic gear.
+Next comes the most important parameter, which is the torque at which the motor operates. Again there are many choices here but the commonly available one is the 2.5kg/cm torque which comes with the Towerpro SG90 Motor. This 2.5kg/cm torque means that the motor can pull a weight of 2.5kg when it is suspended at a distance of 1cm. So if you suspend the load at 0.5cm then the motor can pull a load of 5kg similarly if you suspend the load at 2cm then can pull only 1.25. Based on the load which you use in the project you can select the motor with proper torque. 
+WORKING:
+Servo motor works on PWM (Pulse width modulation) principle, means its angle of rotation is controlled by the duration of applied pulse to its Control PIN. Basically servo motor is made up of DC motor which is controlled by a variable resistor (potentiometer) and some gears.
+
+
+### 
+11] STEPPER MOTOR DRIVER ULN2003:
+
+The Mini Stepper Driver is small size and easy to use. It used ULN2003A to amplify the control signal from the Arduino. The Drive voltage can up to 15v.
+
+![](https://potentiallabs.com/cart/image/cache/catalog/3D%20Printer%20Parts/A4988%20driver%20green%20module-800x800.jpg)
+Features
+	The most easy module to learn how to control the Stepper and finish the simple project.
+	The logic control voltage:3~5.5V
+	Motor Supply Voltage: 5~ 15V
+	it can sink 500mA from a 50V supply,but you'd better limit the driver voltage under 15v.
+	Operating temperature: -25 degree Celsius ~ +90 degree Celsius
+Usage
+	Stepper Control
+This usage is to drive a 28BYJ stepper. The stepper stopped when pushed the stop_button. It also can be changed to control the stepper to counterclockwise or clockwise rotate. 
+
+### 12] JUMPER WIRE:
+
+A jump wire (also known as jumper wire, or jumper) is an electrical wire, or group of them in a cable, with a connector or pin at each end (or sometimes without them – simply "tinned"), which is normally used to interconnect the components of a breadboard or other prototype or test circuit, internally or with other ...
+
+![](https://images-na.ssl-images-amazon.com/images/I/816-FhWxCnL._SX425_.jpg)
+
+### 13] 12V 2A ADAPTER:
+
+An AC adapter, AC/DC adapter, or AC/DC converter[1] is a type of external power supply, often enclosed in a case similar to an AC plug. Other common names include plug pack, plug-in adapter, adapter block, domestic mains adapter, line power adapter, wall wart, power brick, and power adapter. Adapters for battery-powered equipment may be described as chargers or rechargers (see also battery charger). AC adapters are used with electrical devices that require power but do not contain internal components to derive the required voltage and power from mains power. The internal circuitry of an external power supply is very similar to the design that would be used for a built-in or internal supply.
+Working:
+Originally, most AC/DC adapters were linear power supplies, containing a transformer to convert the mains electricity voltage to a lower voltage, a rectifier to convert it to pulsating DC, and a filter to smooth the pulsating waveform to DC, with residual ripple variations small enough to leave the powered device unaffected. Size and weight of the device was largely determined by the transformer, which in turn was determined by the power output and mains frequency. Ratings over a few watts made the devices too large and heavy to be physically supported by a wall outlet. The output voltage of these adapters varied with load; for equipment requiring a more stable voltage, linear voltage regulator circuitry was added. Losses in the transformer and the linear regulator were considerable; efficiency was relatively low, and significant power dissipated as heat even when not driving a load.
+
+![](https://www.makerlab-electronics.com/my_uploads/2017/10/12V-2A-Power-Adapter-01.jpg)
+
+
+### 14]7805IC:
+
+Voltage sources in a circuit may have fluctuations resulting in not providing fixed voltage outputs. A voltage regulator IC maintains the output voltage at a constant value. 7805 IC, a member of 78xx series of fixed linear voltage regulators used to maintain such fluctuations, is a popular voltage regulator integrated circuit (IC). The xx in 78xx indicates the output voltage it provides. 7805 IC provides +5 volts regulated power supply with provisions to add a heat sink.
+
+![](https://4.imimg.com/data4/EQ/LR/MY-23669504/7805-ic-250x250.jpg)
+
+7805IC  Rating: 
+•	Input voltage range 7V- 35V
+•	Current rating Ic = 1A
+•	Output voltage range   VMax=5.2V ,VMin=4.8V
+
+Working:
+•	The AC power supply from mains first gets converted into and unregulated DC and then into a constant regulated DC with the help of this circuit. The circuit is made up of transformer, bridge rectifier made up from diodes, linear voltage regulator 7805 and capacitors. 
+•	If you observe, the working of the circuit can be divided into two parts. In the first part, the AC Mains is converted into unregulated DC and in the second part, this unregulated DC is converted into regulated 5V DC. So, let us start discussing the working with this in mind. 
+•	Initially, a 230V to 12V Step down transformer is taken and its primary is connected to mains supply. The secondary of the transformer is connected to Bridge rectifier (either a dedicated IC or a combination of 4 1N4007 Diodes can be used). 
+•	A 1A fuse is placed between the transformer and the bridge rectifier. This will limit the current drawn by the circuit to 1A. The rectified DC from the bridge rectifier is smoothened out with the help of 1000μF Capacitor. 
+So, the output across the 1000μF Capacitor is unregulated 12V DC. This is given as an input to the 7805 Voltage Regulator IC. 7805 IC then converts this to a regulated 5V DC and the output can be obtained at its output termnals.
+
+
+### 15] RESISTOR:
+
+A resistor is a passive two-terminal electrical component that implements electrical resistance as a circuit element. In electronic circuits, resistors are used to reduce current flow, adjust signal levels, to divide voltages, bias active elements, and terminate transmission lines, among other uses. 
+
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/Electronic-Axial-Lead-Resistors-Array.jpg/1200px-Electronic-Axial-Lead-Resistors-Array.jpg)
