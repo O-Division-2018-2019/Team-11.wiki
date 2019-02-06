@@ -138,3 +138,26 @@ The following materials for the prototype development:
 
 ![capture 5](https://user-images.githubusercontent.com/47130843/52334669-3eaa9000-2a26-11e9-8fda-e956900531f4.PNG) 
 
+### 4. Shoe Sole Cleaning and Polishing Machine.
+
+![capture 6](https://user-images.githubusercontent.com/47130843/52335142-a57c7900-2a27-11e9-831c-5fd7ae94cc48.PNG)
+
+![capture 4](https://user-images.githubusercontent.com/47130843/52335180-ba590c80-2a27-11e9-8347-5a667792939a.PNG)
+
+The schematic representation of the conceptual model for Shoe sole cleaning with polishing machine is as shown
+through a 3-D CAD model in Figure. The conceptual model is designed in order to overcome the disadvantages. In the Figure, the machine relates to shoe sole cleaning (removing of dust, sand and any other unwanted material attached to the sole) and also helps in polishing the shoe.
+The Concept provides easy operation of both shoes sole cleaning and polishing where in polishing operation is
+provided exterior of the machine which helps the user to freely move the shoe over the rotating brush. The polishing
+liquid is applied manually to the shoe during the polishing operation. Entire gears, shaft and bearings mounts are rested
+on the L iron bar base arranged according to the space needed to carry out the operation, at the bottom a tray is
+provided in order to collect the dust particles obtained during the operation of sole cleaning.
+
+The high speed rotation of the brush helps in cleaning the sole of the shoe effectively and the rotating brush attached to
+the same shaft helps in polishing the shoe, where the liquid polish is manually applied to the shoe by the user. Hence
+the shoe sole cleaners are extremely useful in places where the dust due to the footwear is a major problem. The shoe
+sole cleaning with polishing machine is a complete set up produced for cleaning the shoe in order to maintain dust free
+environment and also polishing the shoe to give an elegant look to the shoe as well as to the user. Thus we can
+conclude from the above that the usage of shoe sole cleaning with polishing machine is a must for all the industries
+(chemical, food processing etc) and institutions where cleanliness and dust free environment is a primary requirement.  
+
+
