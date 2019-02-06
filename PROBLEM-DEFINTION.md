@@ -25,6 +25,17 @@ Clients - Machine Owners
 |2|Based on the color requirement of the polish|There should be both brown and black polish|
 |3|Based on the place where the machine is to be placed|The machine should be water proof|
 
+## 1.1 Identify client's objectives
+### Step 1 :Prepare a list of design objectives
+|Sl.No|Objectives|
+|-----|----------|
+|1.|The machine should be affordable|
+|2.|The machine should be user friendly|
+|3.|The machine should be safe|
+|4.|Machine should work without taking much time|
+|5.|Work should be efficient|
+
+
 
 
 
