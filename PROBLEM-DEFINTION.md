@@ -7,10 +7,10 @@ Clients - Machine Owners
 
 |Sl No|Questions such as|Answers|Category|
 |-----|-----------------|-------|--------|
-|1|What is your budget?|Not more than Rs.5000|Constraints|
-|2|What should be the size of the machine?|50cm*30cm*30cm|Constraints|
+|1|What kind of shoe should the machine polish?|Leather|Constraints|
+|2|How much area does the machine should occupy?|The machine should be compact|Constraints|
 |3|Where do you want the machine to be placed?|Inside the home|Constraints|
-|4|What kind of shoe you use?|Leather|Objectives|
+|4|What should the cost of the machine?|Leather|Objectives|
 |5|Which color you prefer?|Black and Brown|Objectives|
 |6|Is there a proper power supply at your home?|Its not regular|Objectives|
 |7|Do you want the machine to notify after the polishing?|Yes|Functions|
