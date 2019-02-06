@@ -10,18 +10,18 @@ Clients - Machine Owners
 |1|What kind of shoe should the machine polish?|Leather|Constraints|
 |2|How much area does the machine should occupy?|The machine should be compact|Constraints|
 |3|Where do you want the machine to be placed?|Inside the home|Constraints|
-|4|What should the cost of the machine?|Leather|Objectives|
-|5|Which color you prefer?|Black and Brown|Objectives|
-|6|Is there a proper power supply at your home?|Its not regular|Objectives|
+|4|What should the cost of the machine?|the cost should be around 5000|Objectives|
+|5|Which color you prefer?|Black or Brown|Objectives|
+|6|||Objectives|
 |7|Do you want the machine to notify after the polishing?|Yes|Functions|
-|8|Do you want the shoe to be cleaned before polishing?|Ya,shoe should be polished|Functions|
+|8|Do you want the shoe to be cleaned before polishing?|Yes,shoe should be cleaned|Functions|
 |9|Do you want the battery backup or power backup?|I need power backup|Functions|
 |10|How much time it should take to polish one shoe?|Around 15 minutes|Functions|
 
 ### Obtain the information through the basic survey and the customer interaction and arrive at requirements
 |Sl.No|Observation and from Lit.Survey|Requirements|
 |-----|-------------------------------|------------|
-|1|Depending on the budget for the machine.|The  cost of the machineshould be around Rs 5000|
+|1|Depending on the budget for the machine.|The  cost of the machine should be around Rs 5000|
 |2|Based on the color requirement of the polish|There should be both brown and black polish|
 |3|Based on the place where the machine is to be placed|The machine should be water proof|
 
