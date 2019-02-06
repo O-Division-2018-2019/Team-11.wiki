@@ -220,3 +220,20 @@ So, the output across the 1000μF Capacitor is unregulated 12V DC. This is given
 A resistor is a passive two-terminal electrical component that implements electrical resistance as a circuit element. In electronic circuits, resistors are used to reduce current flow, adjust signal levels, to divide voltages, bias active elements, and terminate transmission lines, among other uses. 
 
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/Electronic-Axial-Lead-Resistors-Array.jpg/1200px-Electronic-Axial-Lead-Resistors-Array.jpg)
+
+|sl no|components      |mechanism                    |
+|-----|----------------|-----------------------------|
+|1    |Aurdino mega    |receive and sends information|
+|2    |IR Sensor       |senses near by objects       |
+|3    |Dc motor        |converts electrical energy to mechanical energy|
+|4    |2 channel relay |controls various appliances  |
+|5    |potentiometer   |provides variable resistance |
+|6    |breadboard      |acts as construction base    |             
+|7    |wire stripper   |seperates the insulation and the metal core|
+|8    |single strand wire|used for wiring breadboards|
+|9    |LED assorted color|emits light when activated|
+|10   |toy servo SG90 |motor used for steering radio controlled devices|
+|11   |stepper motor  |converts electrical to mechanical energy in steps|
+|12   |adapter        |modifies power or signal attributes|  
+|13   |7805 IC        |gives constant and steady voltage output|
+|14   |Resistor box   |lowers the flow of current  |
