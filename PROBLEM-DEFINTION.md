@@ -56,6 +56,27 @@ Clients - Machine Owners
 
 5.Accuracy
 
+## Based on the information gathered through interaction with the client, initial survey and completing phase 1.1 the problem definition is formulated as follows
+### Problem definition version 1.1
+Design an automatic shoe polishing machine that must be safe enough , affordable and user friendly.It should be affordable.
+
+1.3	identify constraints 
+
+1. Cost of the machine must not exceed Rs.5000
+
+2. The machine will polish only two colours shoes i.e black and brown.
+
+### Problem definition version 1.2
+
+Design a automatic shoe polishing  machine that must be safe, affordable and user friendly. The cost of the machine should not exceed Rs.5000/-  and the machine should be capable of polishing leather shoes of both black and brown colour
+
+### Problem definition version 1.3
+
+Design a automatic shoe polishing  machine that must be safe, affordable and user friendly. The cost of the machine should not exceed Rs.5000/-  and that must polish only two colour shoes i.e black and brown . The machine should notify the user after polishing the shoe and also in the case if the polishing wax gets over . The machine should also have battery backup so that it can be operated even in the absence of electricity. 
+
+
+
+
 
 
 
