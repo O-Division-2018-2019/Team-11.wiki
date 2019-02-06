@@ -128,14 +128,26 @@ provided in order to collect the dust particles obtained during the operation of
 |4    |2 channel relay |Controls various appliances  |
 |5    |Potentiometer   |Provides variable resistance |
 |6    |Breadboard      |Acts as construction base    |             
-|7    |Wire stripper   |Seperates the insulation and the metal core|
-|8    |Single strand wire|Used for wiring breadboards|
-|9    |LED assorted color|Emits light when activated|
-|10   |Toy servo SG90 |Motor used for steering radio controlled devices|
-|11   |Stepper motor  |Converts electrical to mechanical energy in steps|
-|12   |Adapter        |Modifies power or signal attributes|  
-|13   |7805 IC        |Gives constant and steady voltage output|
-|14   |Resistor box   |Lowers the flow of current  |
+|7    |Single strand wire|Used for wiring breadboards|
+|8    |LED assorted color|Emits light when activated|
+|9   |Toy servo SG90 |Motor used for steering radio controlled devices|
+|10   |Stepper motor  |Converts electrical to mechanical energy in steps|
+|11   |Adapter        |Modifies power or signal attributes|  
+|12   |7805 IC        |Gives constant and steady voltage output|
+|13   |Resistor box   |Lowers the flow of current  |
+
+### Links : 
+
+    1.  instructables.com
+    2.  arvoindia.com
+    3.  mechanical.srpec or.in
+    4.  learnmech.com
+    5.  www.ijmter.com
+    6.  www.scribel.com
+    7.  www.aurdino.ac
+    8.  www.electronicshub.org
+    9.  www.wikipedia.org
+    10. www.electrical4u.com
 
 Calculate cost estimation for existing solution
 
