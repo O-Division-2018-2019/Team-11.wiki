@@ -149,6 +149,9 @@ provided in order to collect the dust particles obtained during the operation of
     9.  www.wikipedia.org
     10. www.electrical4u.com
 
+### Observations : 
+
+
 Calculate cost estimation for existing solution
 
 Approximate cost estimation for the existing solution is Rs.5000.which includes the cost of all the components and building materials used for the machine.the cost of all the components required for the machine is around Rs.2120 and Rs.2880 on the other materials and making of the machine.
