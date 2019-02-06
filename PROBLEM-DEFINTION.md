@@ -1,22 +1,23 @@
 # PROBLEM DEFINITION
-DESIGNERS - SNEHA, SHRUSTI, SUDEEP, SRIRAM
+DESIGNERS - SNEHA, SHRUSHTI, SUDEEP, SRIRAM
 
 USERS - Customers
 
 Clients - Machine Owners
 
-|Sl No|Questions such as|Answers|Category|
+|Sl.No|Questions such as|Answers|Category|
 |-----|-----------------|-------|--------|
-|1|What kind of shoe should the machine polish?|Leather|Constraints|
-|2|How much area does the machine should occupy?|The machine should be compact|Constraints|
-|3|Where do you want the machine to be placed?|Inside the home|Constraints|
-|4|What should the cost of the machine?|the cost should be around 5000|Objectives|
-|5|Which color you prefer?|Black or Brown|Objectives|
-|6|||Objectives|
-|7|Do you want the machine to notify after the polishing?|Yes|Functions|
-|8|Do you want the shoe to be cleaned before polishing?|Yes,shoe should be cleaned|Functions|
-|9|Do you want the battery backup or power backup?|I need power backup|Functions|
-|10|How much time it should take to polish one shoe?|Around 15 minutes|Functions|
+|1|What kind of shoe should the machine polish?|Leather|Constraint|
+|2|How much area does the machine should occupy?|The machine should be compact|Constraint|
+|3|How many colors of shoe should the machine polish?|Black|Constraint|
+|3|Where do you want the machine to be placed?|Inside the home|Constraint|
+|4|What should the cost of the machine?|The machine should be affordable|Objective|
+|5|Should the machine be user friendly?|Yes|Objective|
+|6|For how many hours should the machine work for a fully charged battery?|It should work for 3-4 hours|Objective|
+|7|How much time it should take to polish one pair shoe?|It should take less time|Objective|
+|8|Do you want the machine to notify after the polishing?|Yes|Function|
+|9|Should the machine polish every side or one side of the shoe?|The machine should polish every side of the shoe|Function|
+|10|Do you want the battery backup or power backup?|I need power backup|Function|
 
 ### Obtain the information through the basic survey and the customer interaction and arrive at requirements
 |Sl.No|Observation and from Lit.Survey|Requirements|
@@ -37,42 +38,48 @@ Clients - Machine Owners
 
 ## 1.2 Prioritize the identified design objectives
 ### Priority among various is set through a technique called Pair Wise Comparison Chart (PCC) 
-|Objectives|User Friendly|Cost Efficient|Safety|Efficiency|Accuracy|Total Score|
-|----------|-------------|--------------|------|----------|--------|-----------|
+|Objectives|User Friendly|Affordable|Safety|Efficiency|Time Consumption|Total Score|
+|----------|-------------|----------|------|----------|---------------|-----------|
 |User Friendly|*|1|1|1|1|4|
-|Cost Efficient|0|*|1|1|0|3|
+|Affordable|0|*|1|1|0|3|
 |Safety|0|0|*|1|1|2|
 |Efficiency|0|1|0|*|1|2|
-|Accuracy|0|1|0|0|*|1|
+|Time Consumption|0|1|0|0|*|1|
 
 ## Rank the objectives in order of decreasing value of importance and the list is
 1.User Friendly
 
-2.Cost Efficient
+2.Affordable
 
 3.Safety
 
 4.Efficiency
 
-5.Accuracy
+5.Time Consumption
 
 ## Based on the information gathered through interaction with the client, initial survey and completing phase 1.1 the problem definition is formulated as follows
 ### Problem definition version 1.1
-Design an automatic shoe polishing machine that must be safe enough , affordable and user friendly.It should be affordable.
+Design an automatic shoe polishing machine that must be safe enough, affordable, user friendly, efficient, and time consumption.
 
-1.3	identify constraints 
+1.3 Identify constraints 
 
-1. Cost of the machine must not exceed Rs.5000
+1. The machine should polish leather shoes only.
 
-2. The machine will polish only two colours shoes i.e black and brown.
+2. The machine will polish only one color shoes i.e black
+
+3. The machine should be compact.
+
+4. The machine should be placed inside the home.
 
 ### Problem definition version 1.2
 
-Design a automatic shoe polishing  machine that must be safe, affordable and user friendly. The cost of the machine should not exceed Rs.5000/-  and the machine should be capable of polishing leather shoes of both black and brown colour
+Design a automatic shoe polishing  machine that must be safe, affordable, user friendly, efficient, and time consumption.
+The machine should polish only leather shoes, should polish only one color shoes i.e.,black, should be compact and should be placed inside the home. 
 
 ### Problem definition version 1.3
 
-Design a automatic shoe polishing  machine that must be safe, affordable and user friendly. The cost of the machine should not exceed Rs.5000/-  and that must polish only two colour shoes i.e black and brown . The machine should notify the user after polishing the shoe and also in the case if the polishing wax gets over . The machine should also have battery backup so that it can be operated even in the absence of electricity. 
+Design a automatic shoe polishing  machine that must be safe, affordable, user friendly, efficient, and time consumption.
+The machine should polish only leather shoes, should polish only one color shoes i.e.,black, should be compact and should be placed inside the home. The machine should notify after polishing the shoe, should polish every side of the shoe and should have a power backup.
 
 
 
