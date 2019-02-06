@@ -160,4 +160,93 @@ environment and also polishing the shoe to give an elegant look to the shoe as w
 conclude from the above that the usage of shoe sole cleaning with polishing machine is a must for all the industries
 (chemical, food processing etc) and institutions where cleanliness and dust free environment is a primary requirement.  
 
+## Components:
+### 1] IR SENSOR.
+
+A infrared sensor is an electronic device, that emits in order to sense some aspects of the surroundings. An IR sensor can measure the heat of an object as well as detects the motion. These types  of sensors measures only infrared radiation, rather than emitting it that is called as a passive IR sensor. Usually in the infrared spectrum, all the objects radiate some form of thermal radiations. These types of radiations are   invisible to our eyes,  that can be detected by an infrared sensor. The emitter is simply an IR LED and the detector is simply an IR photodiode which is sensitive to IR light of the same wavelength as that emitted by the IR LED. When IR light falls on the photodiode, The resistances and these output voltages, change in proportion to the magnitude of the IR light received.
+
+###2]AURDINO MEGA:
+
+Aurdino  is an open-source electronics platform based on easy-to-use hardware and software. Aurdino  boards are able to read inputs - light on a sensor, a finger on a button, or a Twitter message - and turn it into an output - activating a motor, turning on an LED, publishing something online. You can tell your board what to do by sending a set of instructions to the microcontroller on the board. To do so you use the Aurdino programming language (based on Wiring), and the Arduino Software (IDE) , based on Processing.
+
+### 3] STEPPER MOTOR 28BYJ48:
+
+A stepper motor divides a full rotation in multiple steps. As a result, a stepper motor can be driven much more precisely than a conventional dc motor. In particular, stepper motors are driven step by step. After having a quick look into the data sheet of a stepper, we know exactly   how many degrees correspond to a single step of our motor. With this information, we can precisely turn the rotor of our stepper motor, since we then know how many degrees correspond to a single step.
+
+The 28BYJ-48 is a very cheap stepper motor that often comes with a ULN2003A driver board. Luckily, the Arduino platform has already a built-in stepper library that allows us to control the 28BYJ-48 stepper motor with the ULN2003A driver board. In this tutorial, it is shown how to control the 28BYJ-48 with an Aurdino Uno.
+
+### 4] DC MOTOR:
+
+A DC motor is any of a class of rotary electrical machines that converts direct current electrical energy into mechanical energy. The most common types rely on the forces produced by magnetic fields. Nearly all types of DC motors have some internal mechanism, either electromechanical or electronic , to periodically change the direction of current flow in part of the motor.
+
+DC motors were the first type widely used, since they could be powered from existing direct-current lighting power distribution systems. A DC motor's speed can be controlled over a wide range, using either a variable supply voltage or by changing the strength of current in its field windings. Small DC motors are used in tools, toys, and appliances. The motor can operate on direct current but is a lightweight brushed motor used for portable power tools and appliances. Larger DC motors are used in propulsion of electric vehicles, elevator and hoists, or in drives for steel rolling mills. The advent of power electronics has made replacement of DC motors with ac motors possible in many applications.
+
+### 4] 2CHANNEL RELAY:
+
+A relay is defined as an electrically operated switch; their main use is controlling circuits by a low-power signal or when several circuits must be controlled by one signal. The first relay was used in long distance telegraph circuits as amplifiers, basically they repeated the signal they received from one circuit, and transmitted it into a different one, they were also used in early computers to perform logical operations.
+ The Arduino relay module is designed for a wide range for micro controllers  such as the Arduino board, AVR, PIC, ARM, with digital outputs. This module incorporates 2 relays. The following forms the relay system:
+	 Input: Vcc, connected to the 5V current on the Arduino Board, GND, connected to the ground and 2 digital inputs. (In1 & In2
+	Output: The 2 channel relay module could be considered like a series switches: 2 normally Open (NO), 2 normally closed (NC) and 2 common Pins (COM). 
+
+ **Working:**
+
+channel Relay driver project can be controlled by feeding 2-12V trigger voltage, Very 2 useful project for application like Micro-Controller based projects, Remote controller, Lamp on Off, and any circuits which required isolated high current and high voltage switching by applying any TTL or CMOS level voltage. Two LED works as operation indicator while in , 3 pins screw terminals to connect load and provides  both normally open and normally closed switching
+
+
+![](https://images-na.ssl-images-amazon.com/images/I/51eyw8a9hKL.jpg)
+
+### 5]Potentiometer:
+
+The measuring instrument called potentiometer is essentially a voltage divider used for measuring electric potential (voltage); the component is an implementation of the same principle, hence its name.
+Potentiometers are commonly used to control electrical devices such as volume controls on audio equipment. Potentiometers operated by a mechanism can be used as position transducers , for example, in a  joysick. Potentiometers are rarely used to directly control significant power (more than a watt), since the power dissipated in the potentiometer would be comparable to the power in the controlled load.
+
+
+![](https://cdn.sparkfun.com//assets/parts/4/0/4/9/09939-01.jpg)
+
+Working: The diagram shows the parts present inside a potentiometer. We have a resistive track whose complete resistance will be equal to the rated resistance value of the POT.
+As the symbol suggests a potentiometer is nothing but a resistor with one variable end. Let us assume a 10k potentiometer, here if we measure the resistance between terminal 1 and terminal 3 we will get a value of 10k because both the terminals are fixed ends of the potentiometer. Now, let us place the wiper exactly at 25% from terminal 1 as shown above and if we measure the resistance between 1 and 2 we will get 25% of 10k which is 2.5K and measuring across terminal 2 and 3 will give a resistance of 7.5K.
+So the terminals 1 and 2 or terminals 2 and 3 can be used to obtain the variable resistance and the knob can be used to vary the resistance and set the required value.
+
+### 6]BREADBOARD:
+
+A breadboard is a solder less device for temporary prototype with electronics and test circuit designs. Most electronic components in electronic circuits can be interconnected by inserting their leads or terminals into the holes and then making connections through wires where appropriate.
+
+![](https://cdn-shop.adafruit.com/970x728/64-00.jpg)
+
+WORKING: Breadboards are designed so you can push these leads into the holes. They will be held in place snugly enough that they will not fall out (even if you turn the breadboard upside-down), but lightly enough that you can easily pull on them to remove them. You do not need any special tools to use a solderless breadboard. However, many electronic components are very tiny, and you may find them difficult to handle. A pair of miniature needle nose pliers or tweezers may make it easier to pick up small components.
+1.	Connect the battery pack's red lead to the power bus.
+2.	Connect the battery pack's black lead to the ground bus.
+3.	Connect the resistor from hole B12 to the ground bus.
+4.	Insert the pushbutton's four pins into holes E10, F10, E12, and F12.
+5.	Insert the LED's long lead into the power bus, and the short lead into hole J10.
+
+### 7] WIRE STRIPPER:
+
+A US-style simple manual wire stripper is a pair of opposing blades much like scissor or wire cutler The addition of a center notch makes it easier to cut the insulation without cutting the wire. This type of wire stripper is used by rotating it around the insulation while applying pressure in order to make a cut around the insulation. since the insulation is not bonded to the wire, it then pulls easily off the end. This type of wire stripper can be used on wires of any size. Another type of manual wire stripper is very similar to the simple design previously mentioned, except this type has several notches of varying size. This allows the user to match the notch size to the wire size, thereby eliminating the need for twisting, but can only be used on wire sizes that approximately match one of the notches. Once the device is clamped on, the remainder of the wire can simply be pulled out, leaving the insulation behind.
+
+![](https://5.imimg.com/data5/II/FF/MY-2933409/150-b-heavy-duty-wire-stripper-500x500.jpg)
+Working:
+A wire stripper is a portable handheld tool used by workers, especially electricians, for removing the protective coating of an electric wire in order to replace or repair the wire. It is also capable of stripping the end portions of an electric wire in order to connect them to other wires or to terminals.
+
+
+### 8] SINGLE STRAND WIRE PACKET:
+
+A wire is a single, usually cylindrical, flexible strand or rod of metal. ... The term wire is also used more loosely to refer to a bundle of such strands, as in "multistranded wire", which is more correctly termed a wire rope in mechanics, or a cable in electricity. Wire comes in solid core, stranded, or braided forms.
+
+
+![](https://images-na.ssl-images-amazon.com/images/I/61-60+CC+pL._AC._SR360,460.jpg)
+
+### 9 ] LED ASSORTED COLOUR:
+
+A light-emitting diode (LED) is a semiconductor light source at emits light when current flows through it. Electrons in the semiconductor recombine with electron holes , releasing energy in the form of photons. This effect is called electroluminescence .The color of the light (corresponding to the energy of the photons) is determined by the energy required for electrons to cross the band gap of the semiconductor] White light is obtained by using multiple semiconductors or a layer of light-emitting phosphor on the semiconductor device.
+
+![](https://www.lindmeyers.com/images/100x-led-assorted-colors-individual-5mm-3v-pcb-kit-green-white-red-blue-yellow-1.jpg)
+
+### 10] TOY SERVO 5G90:
+
+Wire Configuration
+Wire Number	Wire Colour	Description
+1	Brown	Ground wire connected to the ground of system
+2	Red	Powers the motor typically +5V is used
+3	Orange	PWM signal is given in through this wire to drive the motor
 
