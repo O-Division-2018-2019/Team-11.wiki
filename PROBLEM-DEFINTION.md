@@ -1,5 +1,5 @@
 # PROBLEM DEFINITION
-DESIGNERS - SNEHA, SHRUSHTI, SUDEEP, SRIRAM
+DESIGNERS - SNEHA, SHRUSTI, SUDEEP, SRIRAM
 
 USERS - Customers
 
@@ -8,16 +8,17 @@ Clients - Machine Owners
 |Sl.No|Questions such as|Answers|Category|
 |-----|-----------------|-------|--------|
 |1|What kind of shoe should the machine polish?|Leather|Constraint|
-|2|How much area does the machine should occupy?|The machine should be compact|Constraint|
+|2|How much area does the machine should occupy?|The machine should be compact to be placed in a small space|Constraint|
 |3|Which color of shoe should the machine polish?|Black|Constraint|
 |3|Where do you want the machine to be placed?|Inside the home|Constraint|
-|4|What should the cost of the machine?|The machine should be affordable|Objective|
-|5|Should the machine be user friendly?|Yes|Objective|
-|6|For how many hours should the machine work for a fully charged battery?|It should work for 3-4 hours|Objective|
-|7|How much time it should take to polish one pair shoe?|It should take less time|Objective|
+|4|What should be the cost of the machine?  |The machine should be affordable considering all the requirements |Objective|
+|5|Should the machine be fixed or portable|the machine should be portable|Objective|
+|6|How much time it should take to polish one pair shoe?|It should take minimum of 5 min|Objective|
+|7|should the machine stop automatically after the polish?|yes|objective|
 |8|Do you want the machine to notify after the polishing?|Yes|Function|
-|9|Should the machine polish every side or one side of the shoe?|The machine should polish every side of the shoe|Function|
+|9|Should the machine clean the shoe before polishing?|Yes the machine should clean the shoe|Function|
 |10|Do you want the battery backup or power backup?|I need power backup|Function|
+|11|What other types of controls do you need ?|It can be a remote controlled machine|Fuction|
 
 ### Obtain the information through the basic survey and the customer interaction and arrive at requirements
 |Sl.No|Observation and from Lit.Survey|Requirements|
