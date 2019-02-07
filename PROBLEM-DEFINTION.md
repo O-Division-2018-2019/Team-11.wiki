@@ -12,18 +12,18 @@ Clients - Machine Owners
 |3|Whether the polish should be wax or liquid ?|Liquid polish|Constraint|
 |4|What should be the cost of the machine?|The machine should be affordable considering all the requirements |Objective|
 |5|How much area does the machine should occupy?|The machine should be compact to be placed in a small space|Objective|
-|6|How much time it should take to polish one pair shoe?|It should take minimum of 5 min|Objective|
-|7|Should the machine stop automatically after the polish?|Yes|Objective|
-|8|What kind of brush do u prefer for polishing?|The brushes should be such that it should not affect the quality of the shoe|Objective|
-|9|What mode of operation do you want?|Coin operated machine|Objective|
-|10|How will the machine start working?|the machine will start immediately after sensing the coin|objective
-|11|Which coin should machine sense?|2 rupee coin|Function|
-|12|Should the machine be fixed or portable?|The machine should be portable|Objective
+|6|What mode of operation do you want?|Coin operated machine|Objective|
+|7|Should the machine be started soon after accepting the coin?|The machine should start immediately after sensing the coin|objective|
+|8|Which coin should machine sense?|2 rupee coin|Function|
+|9|How much time it should take to polish one pair shoe?|It should take minimum of 5 min|Objective|
+|10|Should the machine stop automatically after the polish?|Yes|Objective|
+|11|What kind of brush do u prefer for polishing?|The brushes should be such that it should not affect the quality of the shoe|Objective|
+|12|Should the machine be fixed or portable?|The machine should be portable|Objective|
+|13|Do you want the machine to polish all the sides of shoe?|yes the shoe can be rotated to polish it from all sides|function|
 |13|Do you want the machine to notify after the polishing?|Yes|Function|
 |14|Should the machine clean the shoe before polishing?|Yes the machine should clean the shoe|Function|
 |15|Do you prefer music during the polishing of shoe?|No i dont prefer any kind of sound|Function|
 |16|What if the shoe is other than black and leather?|The machine should not accept the shoe for polishing|Function|
-
 
 ### Obtain the information through the basic survey and the customer interaction and arrive at requirements
 
@@ -39,54 +39,53 @@ Clients - Machine Owners
 |-----|----------|
 |1.|The machine should not affect the quality of the shoe|
 |2.|The machine should be user friendly|
-|3.|The machine should be safe|
-|4.|Machine should work without taking much time|
-|5.|Machine should be coin operated|
+|3.|The work done should be efficient | 
+|4.|Machine should be coin operated|
+|5.|There should time maintenance|
 
 ## 1.2 Prioritize the identified design objectives
 ### Priority among various is set through a technique called Pair Wise Comparison Chart (PCC) 
-|Objectives|User Friendly|Quality|Safety|coin operated machine|Time Consumption|Total Score|
+|Objectives|User Friendly|coin operated machine|efficient work|Quality|Time maintenance|Total Score|
 |----------|-------------|-------|------|-----------------|-----------|
 |User Friendly|*|1|1|1|1|4|
-|Quality|0|*|1|1|0|3|
-|Safety|0|0|*|1|1|2|
-|coin operated machine|0|1|0|*|1|2|
-|Time |0|1|0|0|*|1|
+|coin operated machine|0|*|1|1|0|3|
+|quality|0|0|*|1|1|2|
+|Efficient work|0|1|0|*|1|2|
+|Time maintenance |0|1|0|0|*|1|
 
 ## Rank the objectives in order of decreasing value of importance and the list is
 1.User Friendly
 
-2.Affordable
+2.coin operated machine
 
-3.Safety
+3.quality
 
-4.Efficiency
+4.Efficient work
 
 5.Time Consumption
 
 ## Based on the information gathered through interaction with the client, initial survey and completing phase 1.1 the problem definition is formulated as follows
 ### Problem definition version 1.1
-Design an automatic shoe polishing machine that must be safe enough, affordable, user friendly, efficient, and time consumption.
+Design an automatic and compact shoe polishing machine that must sense the coin and start polisihing the shoe after sensing the coin and which should only black leather shoes.
 
 1.3 Identify constraints 
 
 1. The machine should polish leather shoes only.
 
-2. The machine will polish only one color shoes i.e black
+2. The machine will polish only one color shoes i.e black.
 
-3. The machine should be compact.
+3.the machine should use only liquid polish.
 
-4. The machine should be placed inside the home.
+4. The machine should be compact.
+
 
 ### Problem definition version 1.2
 
-Design a automatic shoe polishing  machine that must be safe, affordable, user friendly, efficient, and time consumption.
-The machine should polish only leather shoes, should polish only one color shoes i.e.,black, should be compact and should be placed inside the home. 
+Design a automatic and compact shoe polishing  machine which should be coin operated and machine should polish only leather shoes, should polish only one color shoes i.e.,black, should be compact and should be placed inside the home,and should be noise free. 
 
 ### Problem definition version 1.3
 
-Design a automatic shoe polishing  machine that must be safe, affordable, user friendly, efficient, and time consumption.
-The machine should polish only leather shoes, should polish only one color shoes i.e.,black, should be compact and should be placed inside the home. The machine should notify after polishing the shoe, should polish every side of the shoe and should have a power backup.
+Design a automatic and compact shoe polishing machine that should be coin operated which polishes only black leather shoe using the liquid polish, which should start polishing the shoe after the coin is inserted and sensed. The brushes used should be soft so that the quality of the shoe should not be affected.the machine should should be such that each and every side of the shoe should be polished and it should take minimum of 5 minutes to polish the shoe and the the machine should be noise free. 
 
 
 
