@@ -8,19 +8,24 @@ Clients - Machine Owners
 |Sl.No|Questions such as|Answers|Category|
 |-----|-----------------|-------|--------|
 |1|What kind of shoe should the machine polish?|Leather|Constraint|
-|2|How much area does the machine should occupy?|The machine should be compact to be placed in a small space|Constraint|
-|3|Which color of shoe should the machine polish?|Black|Constraint|
-|3|Where do you want the machine to be placed?|Inside the home|Constraint|
-|4|What should be the cost of the machine?  |The machine should be affordable considering all the requirements |Objective|
-|5|Should the machine be fixed or portable|the machine should be portable|Objective|
+|2|Which color of shoe should the machine polish?|Black|Constraint|
+|3|Whether the polish should be wax or liquid ?|Liquid polish|Constraint|
+|4|What should be the cost of the machine?|The machine should be affordable considering all the requirements |Objective|
+|5|How much area does the machine should occupy?|The machine should be compact to be placed in a small space|Objective|
 |6|How much time it should take to polish one pair shoe?|It should take minimum of 5 min|Objective|
-|7|should the machine stop automatically after the polish?|yes|objective|
-|8|Do you want the machine to notify after the polishing?|Yes|Function|
-|9|Should the machine clean the shoe before polishing?|Yes the machine should clean the shoe|Function|
-|10|Do you want the battery backup or power backup?|I need power backup|Function|
-|11|What other types of controls do you need ?|It can be a remote controlled machine|Fuction|
+|7|Should the machine stop automatically after the polish?|Yes|Objective|
+|8|What kind of brush do u prefer fir polishing?|The brushes should be such that it should not affect the quality of the shoe|Objective|
+|9|What mode of operation do you want?|Coin operated machine|Objective|
+|10|Which coin should machine sense?|2 rupee coin|Function|
+|11|Should the machine be fixed or portable?|The machine should be portable|Function|
+|12|Do you want the machine to notify after the polishing?|Yes|Function|
+|13|Should the machine clean the shoe before polishing?|Yes the machine should clean the shoe|Function|
+|14|Do you prefer music during the polishing of shoe?|No i dont prefer any kind of sound|Function|
+|15|What if the shoe is other than black and leather?|The machine should not accept the shoe for polishing|Function|
+
 
 ### Obtain the information through the basic survey and the customer interaction and arrive at requirements
+
 |Sl.No|Observation and from Lit.Survey|Requirements|
 |-----|-------------------------------|------------|
 |1|Depending on the budget for the machine.|The  cost of the machine should be around Rs 5000|
@@ -31,18 +36,18 @@ Clients - Machine Owners
 ### Step 1 :Prepare a list of design objectives
 |Sl.No|Objectives|
 |-----|----------|
-|1.|The machine should be affordable|
+|1.|The machine should not affect the quality of the shoe|
 |2.|The machine should be user friendly|
 |3.|The machine should be safe|
 |4.|Machine should work without taking much time|
-|5.|Work should be efficient|
+|5.|Machine should be coin operated|
 
 ## 1.2 Prioritize the identified design objectives
 ### Priority among various is set through a technique called Pair Wise Comparison Chart (PCC) 
-|Objectives|User Friendly|Affordable|Safety|Efficiency|Time Consumption|Total Score|
-|----------|-------------|----------|------|----------|---------------|-----------|
+|Objectives|User Friendly|Quality|Safety|Efficiency|Time Consumption|Total Score|
+|----------|-------------|-------|------|-----------------|-----------|
 |User Friendly|*|1|1|1|1|4|
-|Affordable|0|*|1|1|0|3|
+|Quality|0|*|1|1|0|3|
 |Safety|0|0|*|1|1|2|
 |Efficiency|0|1|0|*|1|2|
 |Time Consumption|0|1|0|0|*|1|
