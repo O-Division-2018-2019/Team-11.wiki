@@ -146,19 +146,6 @@ and only starts working when the switch is turned on.
     9.  www.wikipedia.org
     10. www.electrical4u.com
 
-## Observations :
-
-### 1. Dolphy Silver automatic shoe polishing machine
-
-![](https://rukminim1.flixcart.com/image/832/832/jlqwpe80/shoe-polishing-machine/j/a/h/silver-dolphy-original-imaf8mmqjrhzzwup.jpeg?q=70) 
- 
-The Dolphy silver shoe polishing machine is automatic which has no sole cleaner. The number of brushes present in the machine are 2 for which the machine can be used only for black and brown colored shoes i.e., one brush for black shoes and the other one for brown colored shoes. It has a power consumption of 45 W and requires an input voltage of 220 V. The dimensions of the machine are 35 cm width, 30 cm height and 21 cm depth. The machine weights around 4.5 kg. It costs around 8000 rupees.
-
-### 2. Sole Cleaner Automatic Shoe Polishing Machine
-
-![dddd](https://user-images.githubusercontent.com/47130843/52383788-cf25b680-2aa0-11e9-8407-d9cba34ecbc1.jpg)
-
-The Sole cleaner shoe polishing machine is automatic which has sole cleaner. The number of brushes present in the machine are 2 for which the machine can be used only for black and brown colored shoes i.e., one brush for black shoes and the other one for brown colored shoes. The machine has a power consumption of 145 W and requires an input voltage of 220 V. The dimensions of the machine are 51 cm width, 42.5 cm height and 32.5 cm depth. The machine weights around 16.5 kg. It costs around 12000 rupees.
 
 ## Calculate cost estimation for existing solution
 
