@@ -1,6 +1,17 @@
 # Gathering Pertinent Information
 The primary aim of project is to design, develop and implement automatic shoe polishing machine that helps to achieving low cost polishing, improve quality of polishing the shoe and reduces human effort. Accordingly, it is an objective of the project to provide an apparatus for shining shoes which overcomes the problems encountered in the conventional art and which can obtain a desired shoe shining effect similar to when shined by a manual work or can obtain an excellent shoe shining effect.
 
+Youtube:	
+
+https://youtu.be/-isSe2P8T-4
+
+https://youtu.be/eNqoRIBhIM0
+
+https://youtu.be/WOCrXYIX7e4
+
+https://youtu.be/_OFdCctIEkA
+
+
 ## Existing Solutions:
 
 ### 1. Coin Operated Shoe Polishing Machine.
@@ -136,7 +147,7 @@ provided in order to collect the dust particles obtained during the operation of
 |12   |7805 IC        |Gives constant and steady voltage output|
 |13   |Resistor box   |Lowers the flow of current  |
 
-### Links : 
+## Links : 
 
     1.  instructables.com
     2.  arvoindia.com
@@ -149,9 +160,20 @@ provided in order to collect the dust particles obtained during the operation of
     9.  www.wikipedia.org
     10. www.electrical4u.com
 
-### Observations : 
+## Observations :
 
+### 1. Dolphy Silver automatic shoe polishing machine
 
-Calculate cost estimation for existing solution
+![](https://rukminim1.flixcart.com/image/832/832/jlqwpe80/shoe-polishing-machine/j/a/h/silver-dolphy-original-imaf8mmqjrhzzwup.jpeg?q=70) 
+ 
+The Dolphy silver shoe polishing machine is automatic which has no sole cleaner. The number of brushes present in the machine are 2 for which the machine can be used only for black and brown colored shoes i.e., one brush for black shoes and the other one for brown colored shoes. It has a power consumption of 45 W and requires an input voltage of 220 V. The dimensions of the machine are 35 cm width, 30 cm height and 21 cm depth. The machine weights around 4.5 kg. It costs around 8000 rupees.
 
-Approximate cost estimation for the existing solution is Rs.5000.which includes the cost of all the components and building materials used for the machine.the cost of all the components required for the machine is around Rs.2120 and Rs.2880 on the other materials and making of the machine.
+### 2. Sole Cleaner Automatic Shoe Polishing Machine
+
+![dddd](https://user-images.githubusercontent.com/47130843/52383788-cf25b680-2aa0-11e9-8407-d9cba34ecbc1.jpg)
+
+The Sole cleaner shoe polishing machine is automatic which has sole cleaner. The number of brushes present in the machine are 2 for which the machine can be used only for black and brown colored shoes i.e., one brush for black shoes and the other one for brown colored shoes. The machine has a power consumption of 145 W and requires an input voltage of 220 V. The dimensions of the machine are 51 cm width, 42.5 cm height and 32.5 cm depth. The machine weights around 16.5 kg. It costs around 12000 rupees.
+
+## Calculate cost estimation for existing solution
+
+Approximate cost estimation for the existing solution is Rs.5000.which includes the cost of all the components and building materials used for the machine. the cost of all the components required for the machine is around Rs.2120 and Rs.2880 on the other materials and making of the machine.
