@@ -9,7 +9,7 @@ Clients - Machine Owners
 |-----|-----------------|-------|--------|
 |1|What kind of shoe should the machine polish?|Leather|Constraint|
 |2|How much area does the machine should occupy?|The machine should be compact|Constraint|
-|3|How many colors of shoe should the machine polish?|Black|Constraint|
+|3|Which color of shoe should the machine polish?|Black|Constraint|
 |3|Where do you want the machine to be placed?|Inside the home|Constraint|
 |4|What should the cost of the machine?|The machine should be affordable|Objective|
 |5|Should the machine be user friendly?|Yes|Objective|
