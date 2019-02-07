@@ -109,10 +109,6 @@ and only starts working when the switch is turned on.
 
 ![](https://images-na.ssl-images-amazon.com/images/I/816-FhWxCnL._SX425_.jpg)
 
-### 12] 12V 2A ADAPTER:
-
-![](https://www.makerlab-electronics.com/my_uploads/2017/10/12V-2A-Power-Adapter-01.jpg)
-
 ### 13]7805IC:
 
 ![](https://4.imimg.com/data4/EQ/LR/MY-23669504/7805-ic-250x250.jpg)
