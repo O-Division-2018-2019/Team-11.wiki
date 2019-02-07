@@ -57,17 +57,7 @@ Automatic Foot Dust Cleaning Machine is very much useful in hospitals, houses, a
 
 It is a shoe polishing machine which works on electricity . It needs a good power supply and it polishes only leather and black color shoe.It consists of two brushes and can polish only shoe at a time.It does not contain sensors
 and only starts working when the switch is turned on. 
-
-
-### 4. Shoe Sole Cleaning and Polishing Machine.
-
-![capture 6](https://user-images.githubusercontent.com/47130843/52335142-a57c7900-2a27-11e9-831c-5fd7ae94cc48.PNG)
-
-The Concept provides easy operation of both shoes sole cleaning and polishing where in polishing operation is
-provided exterior of the machine which helps the user to freely move the shoe over the rotating brush. The polishing
-liquid is applied manually to the shoe during the polishing operation. Entire gears, shaft and bearings mounts are rested
-on the L iron bar base arranged according to the space needed to carry out the operation, at the bottom a tray is
-provided in order to collect the dust particles obtained during the operation of sole cleaning.  
+  
 
 ## List of Components:
 
