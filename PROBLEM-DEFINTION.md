@@ -45,13 +45,13 @@ Clients - Machine Owners
 
 ## 1.2 Prioritize the identified design objectives
 ### Priority among various is set through a technique called Pair Wise Comparison Chart (PCC) 
-|Objectives|User Friendly|Quality|Safety|Efficiency|Time Consumption|Total Score|
+|Objectives|User Friendly|Quality|Safety|coin operated machine|Time Consumption|Total Score|
 |----------|-------------|-------|------|-----------------|-----------|
 |User Friendly|*|1|1|1|1|4|
 |Quality|0|*|1|1|0|3|
 |Safety|0|0|*|1|1|2|
-|Efficiency|0|1|0|*|1|2|
-|Time Consumption|0|1|0|0|*|1|
+|coin operated machine|0|1|0|*|1|2|
+|Time |0|1|0|0|*|1|
 
 ## Rank the objectives in order of decreasing value of importance and the list is
 1.User Friendly
