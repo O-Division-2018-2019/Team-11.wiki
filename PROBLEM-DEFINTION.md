@@ -31,8 +31,9 @@ Clients - Machine Owners
 |Sl.No|Observation and from Lit.Survey|Requirements|
 |-----|-------------------------------|------------|
 |1|Depending on the budget for the machine.|The  cost of the machine should be around Rs 5000|
-|2|Based on the color requirement of the polish|There should be both brown and black polish|
-|3|Based on the place where the machine is to be placed|The machine should be water proof|
+|2|Based on the color requirement of the polish|There should be only black polish|
+|3|Based on the material of the shoe|it should polish only leather shoes|
+|4|Based on the operation of machine|The machine should be coin operated|
 
 ## 1.1 Identify client's objectives
 ### Step 1 :Prepare a list of design objectives
