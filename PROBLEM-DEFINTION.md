@@ -10,20 +10,21 @@ Clients - Machine Owners
 |1|What kind of shoe should the machine polish?|Leather|Constraint|
 |2|Which color of shoe should the machine polish?|Black|Constraint|
 |3|Whether the polish should be wax or liquid ?|Liquid polish|Constraint|
-|4|What should be the cost of the machine?|The machine should be affordable considering all the requirements |Objective|
-|5|How much area does the machine should occupy?|The machine should be compact to be placed in a small space|Objective|
-|6|What mode of operation do you want?|Coin operated machine|Objective|
-|7|Should the machine be started soon after accepting the coin?|The machine should start immediately after sensing the coin|objective|
-|8|Which coin should machine sense?|2 rupee coin|Function|
-|9|How much time it should take to polish one pair shoe?|It should take minimum of 5 min|Objective|
-|10|Should the machine stop automatically after the polish?|Yes|Objective|
-|11|What kind of brush do u prefer for polishing?|The brushes should be such that it should not affect the quality of the shoe|Objective|
-|12|Should the machine be fixed or portable?|The machine should be portable|Objective|
-|13|Do you want the machine to polish all the sides of shoe?|yes the shoe can be rotated to polish it from all sides|function|
-|13|Do you want the machine to notify after the polishing?|Yes|Function|
-|14|Should the machine clean the shoe before polishing?|Yes the machine should clean the shoe|Function|
-|15|Do you prefer music during the polishing of shoe?|No i dont prefer any kind of sound|Function|
-|16|What if the shoe is other than black and leather?|The machine should not accept the shoe for polishing|Function|
+|4|what should be the size of the shoe?|8 UK|constraint|
+|5|What should be the cost of the machine?|The machine should be affordable considering all the requirements |Objective|
+|6|How much area does the machine should occupy?|The machine should be compact to be placed in a small space|Objective|
+|7|What mode of operation do you want?|Coin operated machine|Objective|
+|8|Should the machine be started soon after accepting the coin?|The machine should start immediately after sensing the coin|objective|
+|9|Which coin should machine sense?|2 rupee coin|Function|
+|10|How much time it should take to polish one pair shoe?|It should take minimum of 5 min|Objective|
+|11|Should the machine stop automatically after the polish?|Yes|Objective|
+|12|What kind of brush do u prefer for polishing?|The brushes should be such that it should not affect the quality of the shoe|Objective|
+|13|Should the machine be fixed or portable?|The machine should be portable|Objective|
+|14|Do you want the machine to polish all the sides of shoe?|yes the shoe can be rotated to polish it from all sides|function|
+|15|Do you want the machine to notify after the polishing?|Yes|Function|
+|16|Should the machine clean the shoe before polishing?|Yes the machine should clean the shoe|Function|
+|17|Do you prefer music during the polishing of shoe?|No i dont prefer any kind of sound|Function|
+|18|What if the shoe is other than black and leather?|The machine should not accept the shoe for polishing|Function|
 
 ### Obtain the information through the basic survey and the customer interaction and arrive at requirements
 
