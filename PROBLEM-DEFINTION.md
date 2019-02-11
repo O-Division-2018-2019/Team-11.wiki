@@ -10,7 +10,7 @@ Clients - Machine Owners
 |1|What kind of shoe should the machine polish?|Leather|Constraint|
 |2|Which color of shoe should the machine polish?|Black|Constraint|
 |3|Whether the polish should be wax or liquid ?|Liquid polish|Constraint|
-|4|what should be the size of the shoe?|8 UK|constraint|
+|4|what should be the size of the shoe?|8 UK|Constraint|
 |5|What should be the cost of the machine?|The machine should be affordable considering all the requirements |Objective|
 |6|How much area does the machine should occupy?|The machine should be compact to be placed in a small space|Objective|
 |7|What mode of operation do you want?|Coin operated machine|Function|
@@ -60,13 +60,11 @@ Clients - Machine Owners
 
 1.User Friendly
 
-2.Stop automatically
+2.Quality
 
-3.Quality
+3.Portable
 
-4.Portable
-
-5.Time maintenance
+4.Time maintenance
 
 ## Based on the information gathered through interaction with the client, initial survey and completing phase 1.1 the problem definition is formulated as follows
 
