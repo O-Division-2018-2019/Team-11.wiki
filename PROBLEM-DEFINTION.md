@@ -13,17 +13,16 @@ Clients - Machine Owners
 |4|what should be the size of the shoe?|8 UK|Constraint|
 |5|What should be the cost of the machine?|The machine should be affordable considering all the requirements |Objective|
 |6|How much area does the machine should occupy?|The machine should be compact to be placed in a small space|Objective|
-|9|which coin should machine sense?|2 rupee coin|Function|
-|10|How much time it should take to polish one pair shoe?|It should take minimum of 5 min|Objective|
-|11|Should the machine stop automatically after the polish?|Yes|Objective|
-|12|What kind of brush do u prefer for polishing?|The brushes should be such that it should not affect the quality of the shoe|Objective|
-|13|Should the machine be fixed or portable?|The machine should be portable|Objective|
-Should the machine be started soon after accepting the coin?|The machine should start immediately after sensing the coin|Function|
-|9|which coin should machine sense?|2 rupee coin|Function|
-|14|Do you want the machine to polish all the sides of shoe?|yes the shoe can be rotated to polish it from all sides|function|
-|15|Do you want the machine to notify after the polishing?|Yes|Function|
-|16|Should the machine clean the shoe before polishing?|Yes the machine should clean the shoe|Function|
-|17|Do you prefer music during the polishing of shoe?|No i don't prefer any kind of sound|Function|
+|7|How much time it should take to polish one pair shoe?|It should take minimum of 5 min|Objective|
+|8|Should the machine stop automatically after the polish?|Yes|Objective|
+|9|What kind of brush do u prefer for polishing?|The brushes should be such that it should not affect the quality of the shoe|Objective|
+|10|Should the machine be fixed or portable?|The machine should be portable|Objective|
+|11|Should the machine be started soon after accepting the coin?|The machine should start immediately after sensing the coin|Function|
+|12|which coin should machine sense?|2 rupee coin|Function|
+|13|Do you want the machine to polish all the sides of shoe?|yes the shoe can be rotated to polish it from all sides|function|
+|14|Do you want the machine to notify after the polishing?|Yes|Function|
+|15|Should the machine clean the shoe before polishing?|Yes the machine should clean the shoe|Function|
+|16|Do you prefer music during the polishing of shoe?|No i don't prefer any kind of sound|Function|
 
 ### Obtain the information through the basic survey and the customer interaction and arrive at requirements
 
@@ -47,7 +46,7 @@ Should the machine be started soon after accepting the coin?|The machine should 
 ## 1.2 Prioritize the identified design objectives
 ### Priority among various is set through a technique called Pair Wise Comparison Chart (PCC) 
 |Objectives|User Friendly|Quality|Portable|stop automatically|Time maintenance|Total Score|
-|----------|-------------|-------|--------|----------------|-----------|
+|----------|-------------|-------|--------|------------------|----------------|-----------|
 |User Friendly|*|1|1|1|3|
 |Quality|0|*|1|1|2|
 |portable|0|0|*|1|1|
@@ -66,7 +65,7 @@ Should the machine be started soon after accepting the coin?|The machine should 
 
 5.Time maintenance
 
-1.3 Identify constraints 
+Identify constraints 
 
 1. The machine should polish leather shoes only.
 
@@ -76,7 +75,7 @@ Should the machine be started soon after accepting the coin?|The machine should 
 
 4. The machine should be compact.
 
-identify functions
+Identify functions
 
 1.coin operated machine.
 
