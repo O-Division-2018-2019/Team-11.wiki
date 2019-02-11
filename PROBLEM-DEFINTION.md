@@ -67,13 +67,13 @@ Clients - Machine Owners
 
 Identify constraints 
 
-1. The machine should polish leather shoes only.
+1.The machine should polish leather shoes only.
 
-2. The machine will polish only one color shoes i.e black.
+2.The machine will polish only one color shoes i.e black.
 
-3. The machine should use only liquid polish.
+3.The machine should use only liquid polish.
 
-4. The machine should be compact.
+4.The machine should be compact.
 
 Identify functions
 
