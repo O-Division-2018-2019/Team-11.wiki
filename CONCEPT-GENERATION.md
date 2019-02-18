@@ -7,7 +7,7 @@ As per the clients need , a coin operated shoe polishing machine is to be prepar
 |------|--------|
 |power supply| movment of brushes|
 |liqiud polish| polishes the shoe|
-|shoe | cleaned and polished|
+|shoe | cleaned and polished Shoe|
 
 ## REPRESENTATION OF BLACK BOX MODEL
 
@@ -16,6 +16,18 @@ As per the clients need , a coin operated shoe polishing machine is to be prepar
 ## LIST OF FUNCTIONS
 
 ![edited](https://user-images.githubusercontent.com/47131073/52945310-6fc88000-3397-11e9-87cb-b1e91bc1537e.jpg)
+
+## GLASS BOX REPRESENTATION
+## MORPHOLOGICAL CHART
+
+|sl.no |FUNCTIONS  |MEAN 1   |MEAN 2  |MEAN 3   |MEAN 4  |
+|------|-----------|---------|--------|---------|--------|
+|1   |sensors|IR sensors|image sensors|bluetooth sensors|obstacle sensor|
+|2   |movment|wheels|leg|rope and pulley|belt|
+|3   |Accepting input|RF module|bluetooth|wifi|zigbee|
+|4   |micro controller|Aurdino|Rasberry PI|Arm|NXP|
+|5   |Notification|Led blink|Buzzer|VoiceMessage|Display message|
+|6   |Connection|wifi|Bluetooth|Radio control|voice command|
 
 
 
