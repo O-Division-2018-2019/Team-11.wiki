@@ -1,0 +1,4 @@
+## PROBLEM DEFINITION
+As per the clients need , a coin operated shoe polishing machine is to be prepared which starts to clean the shoe immediately after the coin is sensed and it should be light weight,compact and portable. It should polish polish all the sides of the black leather shoe in minimum time.It should clean the shoe before polishing the shoe and should indicate the user after the polish and should stop immediately after the polishing is done.
+
+## LIST OF INPUT AND OUTPUT OF THE AUTOMATIC SHOE POLISHING MACHINE
