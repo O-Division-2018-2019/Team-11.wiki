@@ -17,7 +17,9 @@ As per the clients need , a coin operated shoe polishing machine is to be prepar
 
 ![edited](https://user-images.githubusercontent.com/47131073/52945310-6fc88000-3397-11e9-87cb-b1e91bc1537e.jpg)
 
-## GLASS BOX REPRESENTATION
+## ## GLASS BOX REPRESENTATION
+![clr](https://user-images.githubusercontent.com/47131073/52969395-3bc07f80-33d6-11e9-93cb-9849e1cd12a9.png)
+
 ## MORPHOLOGICAL CHART
 
 |sl.no |FUNCTIONS  |MEAN 1   |MEAN 2  |MEAN 3   |MEAN 4  |
