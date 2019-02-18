@@ -3,7 +3,8 @@ As per the clients need , a coin operated shoe polishing machine is to be prepar
 
 ## LIST OF INPUT AND OUTPUT OF THE AUTOMATIC SHOE POLISHING MACHINE
 
-|Input| Output |
+|Input | Output |
+|------|--------|
 |power supply| movment of brushes|
 |liqiud polish| polishes the shoe|
 |shoe | cleans and polishes|
