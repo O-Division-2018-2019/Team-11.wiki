@@ -15,10 +15,10 @@ As per the clients need , a coin operated shoe polishing machine is to be prepar
 
 ## LIST OF FUNCTIONS
 
-[dn](https://user-images.githubusercontent.com/47131073/52970150-d3bf6880-33d8-11e9-9d49-8210ead7e1f6.jpg)
+![dn](https://user-images.githubusercontent.com/47131073/52970461-d3739d00-33d9-11e9-86a6-f9c92b267a81.jpg)
 
 
-## ## GLASS BOX REPRESENTATION
+## GLASS BOX REPRESENTATION
 ![clr](https://user-images.githubusercontent.com/47131073/52969395-3bc07f80-33d6-11e9-93cb-9849e1cd12a9.png)
 
 ## MORPHOLOGICAL CHART
