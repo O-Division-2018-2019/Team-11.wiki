@@ -17,22 +17,21 @@ As per the clients need , a coin operated shoe polishing machine is to be prepar
 
 ![dn](https://user-images.githubusercontent.com/47131073/52970461-d3739d00-33d9-11e9-86a6-f9c92b267a81.jpg)
 
-![capture 1](https://user-images.githubusercontent.com/47131012/52987137-02146680-3420-11e9-9a02-ee4e87d00cfc.PNG)
+![capture 1](https://user-images.githubusercontent.com/47131073/53000263-f93a8980-344d-11e9-9e3f-988135e865f6.PNG)
 
 
 ## GLASS BOX REPRESENTATION
-![clr](https://user-images.githubusercontent.com/47131073/52969395-3bc07f80-33d6-11e9-93cb-9849e1cd12a9.png)
+
 
 ## MORPHOLOGICAL CHART
 
 |sl.no |FUNCTIONS  |MEAN 1   |MEAN 2  |MEAN 3   |MEAN 4  |
 |------|-----------|---------|--------|---------|--------|
-|1   |sensors|IR sensors|image sensors|bluetooth sensors|obstacle sensor|
-|2   |movment|wheels|leg|rope and pulley|belt|
+|1   |Coin sensors|IR sensors|image sensors|bluetooth sensors|obstacle sensor|
+|2   |Movement|wheels|leg|rope and pulley|belt|
 |3   |Accepting input|RF module|bluetooth|wifi|zigbee|
-|4   |micro controller|Aurdino|Rasberry PI|Arm|NXP|
-|5   |Notification|Led blink|Buzzer|VoiceMessage|Display message|
-|6   |Connection|wifi|Bluetooth|Radio control|voice command|
+|4   |Notification|Led blink|Buzzer|VoiceMessage|Display message|
+|5   |Connection|wifi|Bluetooth|Radio control|voice command|
 
 
 
