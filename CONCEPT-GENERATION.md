@@ -11,7 +11,8 @@ As per the clients need , a coin operated shoe polishing machine is to be prepar
 
 ## REPRESENTATION OF BLACK BOX MODEL
 
-![ed](https://user-images.githubusercontent.com/47131073/52945605-1c0a6680-3398-11e9-8b66-f5c2aaaab7d3.jpg)
+![ed2](https://user-images.githubusercontent.com/47131073/53001615-1886e600-3451-11e9-8ba1-02b424e4c6f9.jpg)
+
 
 ## LIST OF FUNCTIONS
 
