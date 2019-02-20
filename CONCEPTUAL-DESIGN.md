@@ -1,3 +1,48 @@
+### Identified Sub Systems list:
+
+|Sl.No|Sub System Name|
+|-----|---------------|
+|1|Coin Operation|
+|2|Shoe Polishing|
+|3|Notification|
+
+### Interaction of Sub System 1:
+|         |Sub System 2|Sub System 3|
+|---------|------------|------------|
+|Energy Interaction|NO|NO|
+|Data Interaction|YES|NO|
+|Material Interaction|NO|NO|
+|Spatial Interaction|YES|NO|
+
+Explanation:
+There is data and spacial interaction from sub system 1 to sub system 2 as the data is sent from the coin sensor to start the polishing process, coin operation and polishing are connected spatially through cables and actuators.
+
+There is no interaction from sub system 1 to sub system 3.   
+
+
+### Interaction of Sub System 2:
+|         |Sub System 1|Sub System 3|
+|---------|------------|------------|
+|Energy Interaction|NO|YES|
+|Data Interaction|NO|YES|
+|Material Interaction|NO|NO|
+|Spatial Interaction|YES|NO|
+Explanation:
+
+There is only spatial interaction from sub system 2 to sub system 1 as they connected through cables and actuators and no other interactions possible.
+
+There is energy and data interaction from sub system 2 to sub system 3 as the 
+
+### Interaction of Sub System 3:
+|         |Sub System 1|Sub System 2|
+|---------|------------|------------|
+|Energy Interaction|||
+|Data Interaction|||
+|Material Interaction|||
+|Spatial Interaction|||
+Explanation:
+
+
 ## Below are the identified and prioritised Objective
 1.Time maintainance
 
