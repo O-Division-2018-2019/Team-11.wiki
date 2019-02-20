@@ -23,25 +23,28 @@ There is no interaction from sub system 1 to sub system 3.
 ### Interaction of Sub System 2:
 |         |Sub System 1|Sub System 3|
 |---------|------------|------------|
-|Energy Interaction|NO|YES|
+|Energy Interaction|NO|NO|
 |Data Interaction|NO|YES|
 |Material Interaction|NO|NO|
 |Spatial Interaction|YES|NO|
+
 Explanation:
 
 There is only spatial interaction from sub system 2 to sub system 1 as they connected through cables and actuators and no other interactions possible.
 
-There is energy and data interaction from sub system 2 to sub system 3 as the 
+There is data interaction from sub system 2 to sub system 3 as actuator stops working which indicates the end of polishing, the LED bulb glows.
 
 ### Interaction of Sub System 3:
 |         |Sub System 1|Sub System 2|
 |---------|------------|------------|
-|Energy Interaction|||
-|Data Interaction|||
-|Material Interaction|||
-|Spatial Interaction|||
+|Energy Interaction|NO|NO|
+|Data Interaction|NO|NO|
+|Material Interaction|NO|NO|
+|Spatial Interaction|NO|NO|
+
 Explanation:
 
+There is no kind of interaction from sub system 3 to sub system 1 and sub system 3 to sub system 2.
 
 ## Below are the identified and prioritised Objective
 1.Time maintainance
@@ -53,6 +56,7 @@ Explanation:
 4.Portable
 
 ## Assign weightage for the stated objective
+
 |Objectives|Weightage|
 |----------|---------|
 |Time maintainance|9|
@@ -64,13 +68,13 @@ Explanation:
 
 |Objectives|Weightage|Design Idea 1|Design Idea 2|Design Idea 3|Design Idea 4|
 |----------|---------|-------------|-------------|-------------|-------------|
-|Time maintainance|9|
-|Quality|8|
-|Compact|7|
-|Portable|6|
-|+ Score|
-|- Score|
-|Total|
+|Time maintainance|9|||||
+|Quality|8|||||
+|Compact|7|||||
+|Portable|6|||||
+|+ Score|||||
+|- Score|||||
+|Total|||||
 
 The Best Concept selected is
 
@@ -78,19 +82,19 @@ The Best Concept selected is
 
 |Design Idea No.|Objective|Score given|Justification|
 |---------------|---------|-----------|-------------|
-|1|Time maintainance|
-| |Quality|
-| |Compact|
-| |Portable|
-|2|Time maintainance|
-| |Quality|
-| |Compact|
-| |Portable|
-|3|Time maintainance|
-| |Quality|
-| |Compact|
-| |Portable|
-|4|Time maintainance|
-| |Quality|
-| |Compact|
-| |Portable|
+|1|Time maintainance||||
+| |Quality||||
+| |Compact||||
+| |Portable||||
+|2|Time maintainance||||
+| |Quality||||
+| |Compact||||
+| |Portable||||
+|3|Time maintainance||||
+| |Quality||||
+| |Compact||||
+| |Portable||||
+|4|Time maintainance||||
+| |Quality||||
+| |Compact||||
+| |Portable||||
