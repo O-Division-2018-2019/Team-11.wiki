@@ -32,4 +32,4 @@ As per the clients need , a coin operated shoe polishing machine is to be prepar
 |1   |Coin sensors|IR sensors|image sensors|bluetooth sensors|obstacle sensor|
 |2   |Movement|wheels|leg|rope and pulley|belt|
 |3   |Notification|Led blink|Buzzer|Voice Message|Display message|
-|4   |Shoe sole|cloth|air blower|sponge|fan|
+|4   |Shoe sole cleaning|cloth|air blower|sponge|fan|
