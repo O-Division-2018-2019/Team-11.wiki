@@ -29,7 +29,12 @@ As per the clients need , a coin operated shoe polishing machine is to be prepar
 
 |Sl.no |FUNCTIONS  |MEAN 1   |MEAN 2  |MEAN 3   |MEAN 4  |
 |------|-----------|---------|--------|---------|--------|
-|1   |Coin sensors|IR sensors|image sensors|bluetooth sensors|obstacle sensor|
-|2   |Movement|wheels|leg|rope and pulley|belt|
-|3   |Notification|Led blink|Buzzer|Voice Message|Display message|
-|4   |Shoe sole cleaning|cloth|air blower|sponge|fan|
+|1   |Coin sensors|IR sensors|Image sensors|Bluetooth sensors|Obstacle sensor|
+|2   |Movement|Wheels|Leg|Rope and pulley|Belt|
+|3   |Accepting the coin|Tray|Box||
+|4   |Start polishing|DC Motor|Stepper Motor|Servo Motor|PMDC Motor|
+|5   |Liquid polish|Pressure|Sprayer|Vacuum|Liquid motor pump|
+|6   |Shoe sole cleaning|Cloth|Air blower|Sponge|Fan|
+|7   |Sets the brushes|
+|8   |Stop polishing|Timer|Stop Watch|
+|9   |Notification|Led blink|Buzzer|Voice Message|Display message|
