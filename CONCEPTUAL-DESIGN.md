@@ -33,7 +33,7 @@ As per the clients need , a coin operated shoe polishing machine is to be prepar
 |2   |Movement|Wheels|Leg|Rope and pulley|Belt|
 |3   |Accepting the coin|Tray|Box||
 |4   |Start polishing|DC Motor|Stepper Motor|Servo Motor|PMDC Motor|
-|5   |Liquid polish|Pressure|Sprayer|Vacuum|Liquid motor pump|
+|5   |Liquid polish extraction|Pressure||Vacuum|Liquid motor pump|
 |6   |Shoe sole cleaning|Cloth|Air blower|Sponge|Fan|
 |7   |Sets the brushes|
 |8   |Stop polishing|Timer|Stop Watch|
