@@ -1,10 +1,38 @@
-### Identified Sub Systems list:
+## Below are the identified and prioritised Objective
+1.Quality of work
 
-|Sl.No|Sub System Name|
-|-----|---------------|
-|1|Coin Operation|
-|2|Shoe Polishing|
-|3|Notification|
+2.Time maintainance
+
+3.Compact
+
+4.Portable
+
+5.Durable
+
+
+## Assign weightage for the stated objective
+
+|Objectives|Weightage|
+|----------|---------|
+|Time maintainance|9|
+|Quality|8|
+|Compact|7|
+|Portable|6|
+
+## PUGH Chart
+
+|Objectives|Weightage|Design Idea 1|Design Idea 2|Design Idea 3|Design Idea 4|
+|----------|---------|-------------|-------------|-------------|-------------|
+|Time maintainance|9|||||
+|Quality|8|||||
+|Compact|7|||||
+|Portable|6|||||
+|+ Score|||||
+|- Score|||||
+|Total|||||
+
+The Best Concept selected is
+
 
 ### Interaction of Sub System 1:
 |         |Sub System 2|Sub System 3|
@@ -46,14 +74,6 @@ Explanation:
 
 There is no kind of interaction from sub system 3 to sub system 1 and sub system 3 to sub system 2.
 
-## Below are the identified and prioritised Objective
-1.Time maintainance
-
-2.Quality
-
-3.Compact
-
-4.Portable
 
 ## Assign weightage for the stated objective
 
