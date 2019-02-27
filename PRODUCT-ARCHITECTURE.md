@@ -24,13 +24,14 @@
 
 |Objectives|Weightage|Design Idea 1|Design Idea 2|Design Idea 3|Design Idea 4|
 |----------|---------|-------------|-------------|-------------|-------------|
-|Time maintainance|9|||||
-|Quality|8|||||
-|Compact|7|||||
-|Portable|6|||||
-|+ Score|||||
-|- Score|||||
-|Total|||||
+|Quality of work|9|+|-|Datum|++|
+|Time Maintainance|8|-|++|Datum|+|
+|Compact|6|0|-|Datum|-|
+|Portable|5|--|0|Datum|--|
+|Durable|3|+|--|Datum|++|
+|+ Score||12|16||32|
+|- Score||18|20||16|
+|Total||-6|-4|||16|
 
 
 ## Assign weightage for the stated objective
