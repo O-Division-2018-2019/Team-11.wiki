@@ -31,7 +31,7 @@
 |Durable|3|+|--|Datum|++|
 |+ Score||12|16||32|
 |- Score||18|20||16|
-|Total||-6|-4|||16|
+|Total||-6|-4||16|
 
 
 ## Assign weightage for the stated objective
