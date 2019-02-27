@@ -39,22 +39,33 @@
 
 |Design Idea No.|Objective|Score given|Justification|
 |---------------|---------|-----------|-------------|
-|1|Time maintainance||||
+|1|Quality of work| ||||
+| |Time maintainance||||
 | |Quality||||
 | |Compact||||
 | |Portable||||
-|2|Time maintainance||||
+|2|Quality of Work||||
+| |Time maintainance||||
 | |Quality||||
 | |Compact||||
 | |Portable||||
-|3|Time maintainance||||
+|3|Quality of work||||
+| |Time maintainance||||
 | |Quality||||
 | |Compact||||
 | |Portable||||
-|4|Time maintainance||||
+|4|Quality of work||||
+| |Time maintainance||||
 | |Quality||||
 | |Compact||||
 | |Portable||||
+
+## Identified list of sub systems
+|sl.no| Sub system |
+|-----|------------|
+|1|Coin Operation|
+|2|Shoe polishing|
+|3|Notification|
 
 ### Interaction of Sub System 1:
 |         |Sub System 2|Sub System 3|
