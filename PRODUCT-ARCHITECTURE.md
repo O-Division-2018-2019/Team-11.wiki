@@ -14,10 +14,11 @@
 
 |Objectives|Weightage|
 |----------|---------|
-|Time maintainance|9|
-|Quality|8|
-|Compact|7|
-|Portable|6|
+|Quality of work|9|
+|Time maintainance|8|
+|Compact|6|
+|Portable|5|
+|Durable|3|
 
 ## PUGH Chart
 
@@ -31,8 +32,29 @@
 |- Score|||||
 |Total|||||
 
-The Best Concept selected is
 
+## Assign weightage for the stated objective
+
+### Justifications
+
+|Design Idea No.|Objective|Score given|Justification|
+|---------------|---------|-----------|-------------|
+|1|Time maintainance||||
+| |Quality||||
+| |Compact||||
+| |Portable||||
+|2|Time maintainance||||
+| |Quality||||
+| |Compact||||
+| |Portable||||
+|3|Time maintainance||||
+| |Quality||||
+| |Compact||||
+| |Portable||||
+|4|Time maintainance||||
+| |Quality||||
+| |Compact||||
+| |Portable||||
 
 ### Interaction of Sub System 1:
 |         |Sub System 2|Sub System 3|
@@ -73,48 +95,3 @@ There is data interaction from sub system 2 to sub system 3 as actuator stops wo
 Explanation:
 
 There is no kind of interaction from sub system 3 to sub system 1 and sub system 3 to sub system 2.
-
-
-## Assign weightage for the stated objective
-
-|Objectives|Weightage|
-|----------|---------|
-|Time maintainance|9|
-|Quality|8|
-|Compact|7|
-|Portable|6|
-
-## PUGH Chart
-
-|Objectives|Weightage|Design Idea 1|Design Idea 2|Design Idea 3|Design Idea 4|
-|----------|---------|-------------|-------------|-------------|-------------|
-|Time maintainance|9|||||
-|Quality|8|||||
-|Compact|7|||||
-|Portable|6|||||
-|+ Score|||||
-|- Score|||||
-|Total|||||
-
-The Best Concept selected is
-
-### Justifications
-
-|Design Idea No.|Objective|Score given|Justification|
-|---------------|---------|-----------|-------------|
-|1|Time maintainance||||
-| |Quality||||
-| |Compact||||
-| |Portable||||
-|2|Time maintainance||||
-| |Quality||||
-| |Compact||||
-| |Portable||||
-|3|Time maintainance||||
-| |Quality||||
-| |Compact||||
-| |Portable||||
-|4|Time maintainance||||
-| |Quality||||
-| |Compact||||
-| |Portable||||
