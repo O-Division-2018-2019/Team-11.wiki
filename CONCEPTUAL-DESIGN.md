@@ -38,3 +38,21 @@ As per the clients need , a coin operated shoe polishing machine is to be prepar
 |7   |Sets the brushes|
 |8   |Stop polishing|Timer|Stop Watch|
 |9   |Notification|Led blink|Buzzer|Voice Message|Display message|
+
+## Conceptual Designs
+
+### Design 1
+
+![design 1](https://user-images.githubusercontent.com/47130843/53751106-8ca19f00-3ed1-11e9-8580-eb499c3b3048.PNG)
+
+### Design 2
+
+![design 2](https://user-images.githubusercontent.com/47130843/53751258-e99d5500-3ed1-11e9-9b94-6c533cbeadf3.PNG)
+
+### Design 3
+
+![design 3](https://user-images.githubusercontent.com/47130843/53751339-10f42200-3ed2-11e9-8d14-c4e67c80be0c.PNG)
+
+### Design 4
+
+![design 4](https://user-images.githubusercontent.com/47130843/53751404-35e89500-3ed2-11e9-9bfe-85512b903d64.PNG)
