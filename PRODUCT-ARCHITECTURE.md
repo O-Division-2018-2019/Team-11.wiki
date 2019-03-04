@@ -40,29 +40,29 @@
 
 |Design Idea No.|Objective|Score given|Justification|
 |---------------|---------|-----------|-------------|
-|1|Quality of work| ||||
-| |Time maintainance||||
-| |Quality||||
-| |Compact||||
-| |Portable||||
-|2|Quality of Work||||
-| |Time maintainance||||
-| |Quality||||
-| |Compact||||
-| |Portable||||
-|3|Quality of work||||
-| |Time maintainance||||
-| |Quality||||
-| |Compact||||
-| |Portable||||
-|4|Quality of work||||
-| |Time maintainance||||
-| |Quality||||
-| |Compact||||
-| |Portable||||
+|1|Quality of work|+|Liquid polish is used which sprays on the shoe and makes the shoe shine more|
+| |Time maintainance|-|As it polishes only three sides and not the backside of the shoe, it will take some more time to polish the backside of the shoe|
+| |Compact|0|The dimensions of the machine is similar to that of the datum|
+| |Portable|--|It is not portable due to the weight of the machine|
+| |Durable|+|Due to the use of long bristled big brushes and handle to hold the brushes|
+|2|Quality of Work|-|Use of gears in the machine makes the quality of the work less|
+| |Time maintainance|++|Brushes are long bristled and also rotating of the brushes faster reduces the time for polishing|
+| |Compact|-|The machine is not compact due to |
+| |Portable|0|The dimensions and weight of the machine are similar to the datum|
+| |Durable|--|The gears in the gear train may not sustain for longer time when it starts to rotate|
+|3|Quality of work|Datum||
+| |Time maintainance|Datum||
+| |Compact|Datum||
+| |Portable|Datum||
+| |Durable|Datum||
+|4|Quality of work|++|The machine polishes all sides of the shoe in the machine and it also has sensors to sense the shoe in the machine|
+| |Time maintainance|+|The use of high rpm actuator and also use of rack and pinion gear, the polishing of the shoe become faster|
+| |Compact|-|The machine is not compact as it requires a strong, large basement to place all the components in the correct position|
+| |Portable|--|The machine's dimensions are bit large and also due the weight of the big basement the machine is not portable|
+| |Durable|++|Use of strong basement and long brushes makes it more durable|
 
 ## Identified list of sub systems
-|sl.no| Sub system |
+|Sl.no| Sub system |
 |-----|------------|
 |1|Coin Operation|
 |2|Shoe polishing|
