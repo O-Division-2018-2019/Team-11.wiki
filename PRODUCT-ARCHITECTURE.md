@@ -111,3 +111,9 @@ There is data interaction from sub system 2 to sub system 3 as actuator stops wo
 Explanation:
 
 There is no kind of interaction from sub system 3 to sub system 1 and sub system 3 to sub system 2.
+
+Bill of materials
+
+|sl.no|Part name|Material with which the part is made up of|description about the part|quantity required|Fabrication|
+|-----|---------|------------------------------------------|--------------------------|-----------------------------|
+|1|Coin|Alloy of cu and Fe|Rs.5 of specified 
