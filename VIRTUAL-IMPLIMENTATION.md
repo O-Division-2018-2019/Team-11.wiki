@@ -10,11 +10,7 @@
 
 ## 3.Circuit Diagram 
 
-
-
-
-
-
+![sub system 1](https://user-images.githubusercontent.com/47131238/54330666-9a2af780-463c-11e9-9722-d13a48be0c54.PNG)
 
 
 
@@ -31,11 +27,9 @@
 |  | 4 |Base tray|Wood|30cm long, 6cm width| 1 |Oiling|
 |  | 5 |Blower|Plastic|1 Pa pressure| - | - |
 
+## Circuit Diagram
 
-
-
-
-
+![sub system 2](https://user-images.githubusercontent.com/47131238/54330343-55529100-463b-11e9-8e7c-9045b8b3f5ee.PNG)
 
 
 
@@ -45,12 +39,14 @@
 
 
 # SUB SYSTEM 3
-## 1.Flow Chart 3
+## 1.Flow Chart 
 ![FLOWCHART3](https://user-images.githubusercontent.com/47131073/54327519-6ba71f80-4630-11e9-8c45-5c1ee3315358.jpg)
 
+## Billing
 |Notification|Sl no|Part name|Material with which the part is made of|Description|Quantity required|Fabrication|
 |------------|-----|---------|---------------------------------------|-----------|-----------------|-----------|
 | | 1 | LED | - |1.8 mm LED(tip)| 1 | - |
 
+## Circuit Diagram
 
-
+![sub system 3](https://user-images.githubusercontent.com/47131238/54330508-fd685a00-463b-11e9-999f-52b09b48ff34.PNG)
