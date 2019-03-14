@@ -24,7 +24,7 @@
 |  | 1 |Shoe |Leather|Size-9 to 10(20 to 25 cm)|1+1| - |
 |  | 2 |Brushes|Fibre bristles with polisher attached|2 brushes of 10 cm, 2 brushes of 5 cm | 4 | - |
 |  | 3 |DC Motor| - |12 V, 10 rpm| 4 | - |
-|  | 4 |Base tray|Wood|30cm long, 6cm width| 1 |Oiling|
+|  | 4 |Base tray|Foam Board|10 mm thickness| 1 | - |
 |  | 5 |Blower|Plastic|1 Pa pressure| - | - |
 
 ## Circuit Diagram
@@ -46,6 +46,8 @@
 |Notification|Sl no|Part name|Material with which the part is made of|Description|Quantity required|Fabrication|
 |------------|-----|---------|---------------------------------------|-----------|-----------------|-----------|
 | | 1 | LED | - |1.8 mm LED(tip)| 1 | - |
+| | 2 |Resistor|Metal-oxide film|150 ohm| 2 | - |
+| | 3 |Buzzer|Piezoceramic disc, Brass | 1 | - |
 
 ## Circuit Diagram
 
