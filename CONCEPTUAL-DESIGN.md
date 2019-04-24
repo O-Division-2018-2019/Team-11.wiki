@@ -6,7 +6,7 @@ As per the clients need , a coin operated shoe polishing machine is to be prepar
 |Input | Output |
 |------|--------|
 |Power supply| Vibration and Heat|
-|Coin | Starts polishing |
+|Shoe | Starts polishing |
 |Liquid polish|Polished the shoe|
 
 ## REPRESENTATION OF BLACK BOX MODEL
