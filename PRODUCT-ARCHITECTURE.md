@@ -64,7 +64,7 @@
 ## Identified list of sub systems
 |Sl.no| Sub system |
 |-----|------------|
-|1|Coin Operation|
+|1|Sensing the shoe|
 |2|Shoe polishing|
 |3|Notification|
 
@@ -81,7 +81,7 @@
 |Spatial Interaction|YES|NO|
 
 Explanation:
-There is data and spacial interaction from sub system 1 to sub system 2 as the data is sent from the coin sensor to start the polishing process, coin operation and polishing are connected spatially through cables and actuators.
+There is data and spacial interaction from sub system 1 to sub system 2 as the data is sent from the coin sensor to start the polishing process, sensor operation and polishing are connected spatially through cables and actuators.
 
 There is no interaction from sub system 1 to sub system 3.   
 
@@ -115,5 +115,4 @@ There is no kind of interaction from sub system 3 to sub system 1 and sub system
 Bill of materials
 
 |sl.no|Part name|Material with which the part is made up of|description about the part|quantity required|Fabrication|
-|-----|---------|------------------------------------------|--------------------------|-----------------------------|
-|1|Coin|Alloy of cu and Fe|Rs.5 of specified 
+|-----|---------|------------------------------------------|--------------------------|-----------------|-----------| 
