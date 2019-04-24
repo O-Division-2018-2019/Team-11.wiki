@@ -4,8 +4,7 @@
 
 |Coin Sensing|Sl no|Part name|Material with which the part is made of|Description|Quantity required|Fabrication|
 |------------|-----|---------|---------------------------------------|-----------|-----------------|-----------|
-|  | 1 |Coin|Alloy of copper and iron|Rs 5 of specified weight| 1 | - |
-|  | 2 |Coin sensor|Metallic device|5*10 cm| 1 | - |
+|  | 1 |
 
 
 ## 3.Circuit Diagram 
