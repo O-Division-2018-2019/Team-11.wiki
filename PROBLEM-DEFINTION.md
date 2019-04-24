@@ -17,12 +17,11 @@ Clients - Machine Owners
 |8|Should the machine stop automatically after the polish?|Yes|Objective|
 |9|What kind of brush do u prefer for polishing?|The brushes should be such that it should not affect the quality of the shoe|Objective|
 |10|Should the machine be fixed or portable?|The machine should be portable|Objective|
-|11|Should the machine be started soon after accepting the coin?|The machine should start immediately after sensing the coin|Function|
-|12|which coin should machine sense?|2 rupee coin|Function|
-|13|Do you want the machine to polish all the sides of shoe?|yes the shoe can be rotated to polish it from all sides|function|
-|14|Do you want the machine to notify after the polishing?|Yes|Function|
-|15|Should the machine clean the shoe before polishing?|Yes the machine should clean the shoe|Function|
-|16|Do you prefer music during the polishing of shoe?|No i don't prefer any kind of sound|Function|
+|11|Do you want the machine to polish all the sides of shoe?|yes the shoe can be rotated to polish it from all sides|function|
+|12|Do you want the machine to notify after the polishing?|Yes|Function|
+|13|Should the machine clean the shoe before polishing?|Yes the machine should clean the shoe|Function|
+|14|Do you prefer music during the polishing of shoe?|No i don't prefer any kind of sound|Function|
+|15|How does the shoe start polishing the shoe?|The machine should sense the shoe and then start the polishing process|Function|
 
 ### Obtain the information through the basic survey and the customer interaction and arrive at requirements
 
@@ -31,7 +30,7 @@ Clients - Machine Owners
 |1|Depending on the budget for the machine.|The  cost of the machine should be around Rs 5000|
 |2|Based on the color requirement of the polish|There should be only black polish|
 |3|Based on the material of the shoe|it should polish only leather shoes|
-|4|Based on the operation of machine|The machine should be coin operated|
+|4|Based on the operation of machine|The machine should be sensor operated|
 
 ## 1.1 Identify client's objectives
 ### Step 1 :Prepare a list of design objectives
@@ -77,28 +76,28 @@ Identify constraints
 
 Identify functions
 
-1.coin operated machine.
+1. Sensor operated machine.
 
-2.clean the shoe before polishing.
+2. clean the shoe before polishing.
 
-3.polish all the sides of the shoe.
+3. polish all the sides of the shoe.
 
-4.Notify after the polishing.
+4. Notify after the polishing.
 
-5.it should be noise free.
+5. it should be noise free.
 
 ### Problem definition version 1.1
 
-Design an automatic and compact shoe polishing machine which should be coin operated  and should only polish black leather  shoes.
+Design an automatic and compact shoe polishing machine which should be sensor operated  and should only polish black leather shoes.
 
 
 ### Problem definition version 1.2
 
-Design a automatic and compact shoe polishing  machine which should be coin operated and machine should polish only leather shoes, should polish only one color shoes i.e.,black, should be compact and should be placed inside the home,and should be noise free. 
+Design a automatic and compact shoe polishing  machine which should be sensor operated and machine should polish only leather shoes, should polish only one color shoes i.e.,black, should be compact and should be placed inside the home,and should be noise free. 
 
 ### Problem definition version 1.3
 
-Design a automatic and compact shoe polishing machine that should be coin operated which polishes only black leather shoe using the liquid polish,and should be compact and should be placed inside the home which should be noise free. which should start polishing the shoe after the coin is inserted and sensed. The brushes used should be soft so that the quality of the shoe should not be affected.the machine should should be such that each and every side of the shoe should be polished and it should take minimum of 5 minutes to polish the shoe. 
+Design a automatic and compact shoe polishing machine that should be sensor operated which polishes only black leather shoe using the liquid polish,and should be compact and should be placed inside the home which should be noise free. which should start polishing the shoe after the shoe is sensed. The brushes used should be soft so that the quality of the shoe should not be affected.the machine should should be such that each and every side of the shoe should be polished and it should take minimum of 5 minutes to polish the shoe. 
 
 
 
