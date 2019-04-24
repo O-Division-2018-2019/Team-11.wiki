@@ -2,15 +2,14 @@
 ## 1.Flow chart
 ## 2.Bill of Materials
 
-|Coin Sensing|Sl no|Part name|Material with which the part is made of|Description|Quantity required|Fabrication|
+|Sensing the shoe|Sl no|Part name|Material with which the part is made of|Description|Quantity required|Fabrication|
 |------------|-----|---------|---------------------------------------|-----------|-----------------|-----------|
-|  | 1 |
+|  | 1 |Ultrasonic sensor|-|HC-SR04|1|-|
 
 
 ## 3.Circuit Diagram 
 
-![sub system 1](https://user-images.githubusercontent.com/47131238/54330666-9a2af780-463c-11e9-9722-d13a48be0c54.PNG)
-
+![sensor](https://user-images.githubusercontent.com/47130843/56664011-f44fbb80-66c4-11e9-8be0-e8a0b08947a0.PNG)
 
 
 # SUB SYSTEM 2
@@ -31,12 +30,6 @@
 ![sub system 2](https://user-images.githubusercontent.com/47131238/54330343-55529100-463b-11e9-8e7c-9045b8b3f5ee.PNG)
 
 
-
-
-
-
-
-
 # SUB SYSTEM 3
 ## 1.Flow Chart 
 ![FLOWCHART3](https://user-images.githubusercontent.com/47131073/54327519-6ba71f80-4630-11e9-8c45-5c1ee3315358.jpg)
@@ -51,3 +44,8 @@
 ## Circuit Diagram
 
 ![sub system 3](https://user-images.githubusercontent.com/47131238/54330508-fd685a00-463b-11e9-999f-52b09b48ff34.PNG)
+
+
+3D MODEL
+
+![machine](https://user-images.githubusercontent.com/47130843/56667929-4b0cc380-66cc-11e9-9a73-e98a031dc41c.PNG)
