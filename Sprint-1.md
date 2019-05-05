@@ -6,6 +6,8 @@ Building phase of sprint 1 involves the sensing of the shoe. Sensing of shoe is 
 
 ## Fabrication Plan 
 
+The ultrasonic sensor HC-SR04 is placed and programmed as below such that whenever an obstacle is detected, the polishing process starts. All other components are placed under the whole machine and attached to the base using the help two-way tape and insulating tape.
+
 ## Program
 
 const int trigPin = 9;
@@ -54,7 +56,12 @@ Serial.println(distance);
 
 ## Interaction Aspects Details
 
+There is data interaction between the sensor and the polishing process, when the obstacle is detected by the ultrasonic sensor the polishing process starts.
+
 ## Functionality Test Report
+
+When a shoe is placed, the ultrasonic sensor detects the shoe and the polishing process starts by the motion of the motor.
+It was submitted on 4 April 2019.
 
 
 
