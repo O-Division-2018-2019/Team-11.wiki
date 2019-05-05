@@ -17,6 +17,7 @@ long duration;
 int distance;
 
 void setup()
+
 {
 
 pinMode(trigPin, OUTPUT); // Sets the trigPin as an Output
@@ -28,6 +29,7 @@ Serial.begin(9600); // Starts the serial communication
 }
 
 void loop()
+
 {
 
 digitalWrite(trigPin, LOW);
@@ -50,8 +52,10 @@ Serial.println(distance);
 
 }
 
+## Interaction Aspects Details
+
 ## Functionality Test Report
 
-## Interaction Aspects Details
+
 
 
