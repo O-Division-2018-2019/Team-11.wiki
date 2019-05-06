@@ -9,55 +9,90 @@
 ## Program
 
 #include<Servo.h>
+
 Servo s1;
 
 void setup()
+
 {
 
  pinMode(6,OUTPUT);
+
  pinMode(7,OUTPUT);
+
  pinMode(8,OUTPUT);
+
  pinMode(9,OUTPUT);
+
  pinMode(10,OUTPUT);
+
  pinMode(11,OUTPUT);
+
  s1.attach(13);
+
    Serial.begin(9600);
+
 }
 
 
 void loop() 
+
 {
 
 
   digitalWrite(6,HIGH);
+
   digitalWrite(7,LOW);
+
   digitalWrite(8,HIGH);
+
   digitalWrite(9,LOW);
+
   digitalWrite(10,HIGH);
+
   digitalWrite(11,LOW);
+
   delay(500);
 
 
   digitalWrite(7,HIGH);
+
   digitalWrite(6,LOW);
+
   digitalWrite(9,HIGH);
+
   digitalWrite(8,LOW);
+
   digitalWrite(11,HIGH);
+
   digitalWrite(10,LOW);
+
   delay(500);
   
   s1.write(0);
+
   delay(30);
+
   s1.write(70);
+
    delay(30);
+
   s1.write(0);
+
    delay(30);
+
   s1.write(70);
+
    delay(30);
+
   s1.write(0);
+
    delay(30);
+
   s1.write(70);
+
   delay(100);
+
 }
 
 ## Interaction Aspect Details
