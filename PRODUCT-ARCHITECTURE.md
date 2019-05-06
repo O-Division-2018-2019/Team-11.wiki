@@ -99,19 +99,3 @@ There is only spatial interaction from sub system 2 to sub system 1 as they conn
 
 There is data interaction from sub system 2 to sub system 3 as actuator stops working which indicates the end of polishing, the LED bulb glows.
 
-### Interaction of Sub System 3:
-|         |Sub System 1|Sub System 2|
-|---------|------------|------------|
-|Energy Interaction|NO|NO|
-|Data Interaction|NO|NO|
-|Material Interaction|NO|NO|
-|Spatial Interaction|NO|NO|
-
-Explanation:
-
-There is no kind of interaction from sub system 3 to sub system 1 and sub system 3 to sub system 2.
-
-Bill of materials
-
-|sl.no|Part name|Material with which the part is made up of|description about the part|quantity required|Fabrication|
-|-----|---------|------------------------------------------|--------------------------|-----------------|-----------| 
