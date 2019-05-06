@@ -15,7 +15,6 @@
 
 # SUB SYSTEM 2
 ## 1.Flow chart
-![flowchaert2](https://user-images.githubusercontent.com/47131073/54327291-95137b80-462f-11e9-81e3-48ebd78a9adf.jpg)
 
 ## Billing
 |Shoe Polishing|Sl no|Part name|Material with which the part is made of|Description|Quantity required|Fabrication|
