@@ -13,23 +13,6 @@
 ![sensor](https://user-images.githubusercontent.com/47130843/56664011-f44fbb80-66c4-11e9-8be0-e8a0b08947a0.PNG)
 
 
-# SUB SYSTEM 2
-## 1.Flow chart
-![new 2](https://user-images.githubusercontent.com/47131073/57236672-3e308e00-7043-11e9-801a-b1ea1126028e.jpg)
-
-
-## Billing
-|Shoe Polishing|Sl no|Part name|Material with which the part is made of|Description|Quantity required|Fabrication|
-|--------------|-----|---------|---------------------------------------|-----------|-----------------|-----------|
-|  | 1 |Shoe |Leather|Size-9 to 10(20 to 25 cm)|1+1| - |
-|  | 2 |Brushes|Fibre bristles with polisher attached|2 brushes of 10 cm, 2 brushes of 5 cm | 4 | - |
-|  | 3 |DC Motor| - |12 V, 10 rpm| 4 | - |
-|  | 4 |Base tray|Foam Board|10 mm thickness| 1 | - |
-|  | 5 |Blower|Plastic|1 Pa pressure| - | - |
-
-## Circuit Diagram
-
-![sub system 2](https://user-images.githubusercontent.com/47131238/54330343-55529100-463b-11e9-8e7c-9045b8b3f5ee.PNG)
 
 3D MODEL
 
