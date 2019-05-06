@@ -65,11 +65,11 @@ and only starts working when the switch is turned on.
 
 ![](https://store-cdn.arduino.cc/usa/catalog/product/cache/1/image/520x330/604a3538c15e081937dbfbd20aa60aad/a/0/a000067_featured_1_.jpg)
 
-### 2] DC MOTOR:
+### 2] 2CHANNEL RELAY:
 
 ![](http://eecs.oregonstate.edu/education/images/2chrelay.png)
 
-### 3] 2CHANNEL RELAY:
+### 3] DC MOTOR
 
 ![](https://4.imimg.com/data4/LW/QD/MY-125053/dc-motor-500x500.jpg)
 
