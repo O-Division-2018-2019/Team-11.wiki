@@ -7,7 +7,7 @@
 
 ![circuit](https://user-images.githubusercontent.com/47130843/57244863-016e9200-7057-11e9-917f-7d36039bd7f6.PNG)
 
-## bill of materials
+## Bill of materials
 |Shoe polishing|Sl no|Part name|Material with which the part is made of|Description|Quantity required|Fabrication|
 |------------|-----|---------|---------------------------------------|-----------|-----------------|-----------|
 |  | 1 |Ultrasonic sensor|-|HC-SR04|1|-|
