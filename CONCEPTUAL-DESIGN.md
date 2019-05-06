@@ -18,12 +18,12 @@ As per the clients need shoe polishing machine is to be prepared which starts to
 
 ![dn](https://user-images.githubusercontent.com/47131073/52970461-d3739d00-33d9-11e9-86a6-f9c92b267a81.jpg)
 
-![capture](https://user-images.githubusercontent.com/47131012/53082055-1ccf0400-3522-11e9-8959-533151313cd8.PNG)
+![flow chart](https://user-images.githubusercontent.com/47130843/57244709-9d4bce00-7056-11e9-9ba9-08a46857208f.PNG)
 
 
 ## GLASS BOX REPRESENTATION
 
-![clr](https://user-images.githubusercontent.com/47131012/53083546-29089080-3525-11e9-8127-fb84d3c3c6af.png)
+![glass](https://user-images.githubusercontent.com/47130843/57244757-b9e80600-7056-11e9-8a0e-6a079b0ad437.PNG)
 
 ## MORPHOLOGICAL CHART
 
@@ -32,8 +32,6 @@ As per the clients need shoe polishing machine is to be prepared which starts to
 |1   |Shoe sensors|IR sensors|Image sensors|Bluetooth sensors|Obstacle sensor|
 |2   |Movement|Wheels|Leg|Rope and pulley|Belt|
 |4   |Start polishing|DC Motor|Stepper Motor|Servo Motor|PMDC Motor|
-|7   |Stop polishing|Timer|Stop Watch|
-|8   |Notification|Led blink|Buzzer|Voice Message|Display message|
 
 ## Conceptual Designs
 
