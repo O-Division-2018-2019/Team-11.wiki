@@ -9,3 +9,6 @@
 
 
 ## bill of materials
+|Sensing the shoe|Sl no|Part name|Material with which the part is made of|Description|Quantity required|Fabrication|
+|------------|-----|---------|---------------------------------------|-----------|-----------------|-----------|
+|  | 1 |Ultrasonic sensor|-|HC-SR04|1|-|
