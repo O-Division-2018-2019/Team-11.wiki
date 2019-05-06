@@ -12,3 +12,8 @@
 |Sensing the shoe|Sl no|Part name|Material with which the part is made of|Description|Quantity required|Fabrication|
 |------------|-----|---------|---------------------------------------|-----------|-----------------|-----------|
 |  | 1 |Ultrasonic sensor|-|HC-SR04|1|-|
+|  | 2 |Shoe |Leather|Size-9 to 10(20 to 25 cm)|1+1| - |
+|  | 3 |Brushes|Fibre bristles with polisher attached|2 brushes of 10 cm, 2 brushes of 5 cm | 4 | - |
+|  | 4 |DC Motor| - |12 V, 10 rpm| 4 | - |
+|  | 5 |Base tray|Foam Board|10 mm thickness| 1 | - |
+|  | 6 |Blower|Plastic|1 Pa pressure| - | - |
