@@ -61,78 +61,48 @@ and only starts working when the switch is turned on.
 
 ## List of Components:
 
-### 1] IR SENSOR.   
-
-![arduino-ir-infrared-obstacle-avoidance-sensor-module-500x500](https://user-images.githubusercontent.com/47131012/52362147-e5625100-2a65-11e9-9de5-6f113582443a.png)
-
-### 2]AURDINO MEGA:
+### 1]AURDINO MEGA:
 
 ![](https://store-cdn.arduino.cc/usa/catalog/product/cache/1/image/520x330/604a3538c15e081937dbfbd20aa60aad/a/0/a000067_featured_1_.jpg)
 
-### 3] STEPPER MOTOR 28BYJ48:
-
-![](![s-l225](https://user-images.githubusercontent.com/47131012/52362258-265a6580-2a66-11e9-8c99-bb63f05dbff5.jpg))
-
-### 4] DC MOTOR:
+### 2] DC MOTOR:
 
 ![](http://eecs.oregonstate.edu/education/images/2chrelay.png)
 
-### 4] 2CHANNEL RELAY:
+### 3] 2CHANNEL RELAY:
 
 ![](https://4.imimg.com/data4/LW/QD/MY-125053/dc-motor-500x500.jpg)
 
-### 5]Potentiometer:
-
-![](https://cdn.sparkfun.com//assets/parts/4/0/4/9/09939-01.jpg)
-
-### 6]BREADBOARD:
+### 4]BREADBOARD:
 
 ![](https://cdn-shop.adafruit.com/970x728/64-00.jpg)
 
-### 7] SINGLE STRAND WIRE PACKET:
+### 5] SINGLE STRAND WIRE PACKET:
 
 ![](https://images-na.ssl-images-amazon.com/images/I/61-60+CC+pL._AC._SR360,460.jpg)
 
-### 8 ] LED ASSORTED COLOUR:
+### 6 ] LED ASSORTED COLOUR:
 
 ![](https://www.lindmeyers.com/images/100x-led-assorted-colors-individual-5mm-3v-pcb-kit-green-white-red-blue-yellow-1.jpg)
 
-### 9] TOY SERVO 5G90:
-
-![](https://components101.com/sites/default/files/component_pin/Servo-Motor-Wires.png)
-
-### 10] STEPPER MOTOR DRIVER ULN2003:
-
-![](https://potentiallabs.com/cart/image/cache/catalog/3D%20Printer%20Parts/A4988%20driver%20green%20module-800x800.jpg)
-
-### 11] JUMPER WIRE:
+### 7] JUMPER WIRE:
 
 ![](https://images-na.ssl-images-amazon.com/images/I/816-FhWxCnL._SX425_.jpg)
 
-### 13]7805IC:
-
-![](https://4.imimg.com/data4/EQ/LR/MY-23669504/7805-ic-250x250.jpg)
-
-### 14] RESISTOR:
+### 8] RESISTOR:
 
 ![](https://5.imimg.com/data5/FN/KR/MY-9350262/10-k-ohm-resistor-1-4-watt-100-pack-500x500.jpg)
 
 |Sl No|Components      |Mechanism                    |
 |-----|----------------|-----------------------------|
 |1    |Aurdino mega    |Receive and sends information|
-|2    |IR Sensor       |Senses near by objects       |
-|3    |Dc motor        |Converts electrical energy to mechanical energy|
-|4    |2 channel relay |Controls various appliances  |
-|5    |Potentiometer   |Provides variable resistance |
-|6    |Breadboard      |Acts as construction base    |             
-|7    |Single strand wire|Used for wiring breadboards|
-|8    |LED assorted color|Emits light when activated|
-|9   |Toy servo SG90 |Motor used for steering radio controlled devices|
-|10   |Stepper motor  |Converts electrical to mechanical energy in steps|
-|11   |Adapter        |Modifies power or signal attributes|  
-|12   |7805 IC        |Gives constant and steady voltage output|
-|13   |Resistor box   |Lowers the flow of current  |
-
+|2    |Dc motor        |Converts electrical energy to mechanical energy|
+|3    |2 channel relay |Controls various appliances  |
+|4    |Breadboard      |Acts as construction base    |             
+|5    |Single strand wire|Used for wiring breadboards|
+|6    |LED assorted color|Emits light when activated|
+|7    |Adapter        |Modifies power or signal attributes|  
+|8    |ultrasonicsensor| senses the obstacle|
 ## Links : 
 
     1.  instructables.com
