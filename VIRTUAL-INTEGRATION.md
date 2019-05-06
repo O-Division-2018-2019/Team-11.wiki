@@ -9,7 +9,7 @@
 
 
 ## bill of materials
-|Sensing the shoe|Sl no|Part name|Material with which the part is made of|Description|Quantity required|Fabrication|
+|shoe polishing|Sl no|Part name|Material with which the part is made of|Description|Quantity required|Fabrication|
 |------------|-----|---------|---------------------------------------|-----------|-----------------|-----------|
 |  | 1 |Ultrasonic sensor|-|HC-SR04|1|-|
 |  | 2 |Shoe |Leather|Size-9 to 10(20 to 25 cm)|1+1| - |
