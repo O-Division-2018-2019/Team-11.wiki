@@ -10,7 +10,7 @@ Clients - Machine Owners
 |1|What kind of shoe should the machine polish?|Leather|Constraint|
 |2|Which color of shoe should the machine polish?|Black|Constraint|
 |3|Whether the polish should be wax or liquid ?|Liquid polish|Constraint|
-|4|what should be the size of the shoe?|8 UK|Constraint|
+|4|what should be the size of the shoe?|7 UK|Constraint|
 |5|What should be the cost of the machine?|The machine should be affordable considering all the requirements |Objective|
 |6|How much area does the machine should occupy?|The machine should be compact to be placed in a small space|Objective|
 |7|How much time it should take to polish one pair shoe?|It should take minimum of 5 min|Objective|
