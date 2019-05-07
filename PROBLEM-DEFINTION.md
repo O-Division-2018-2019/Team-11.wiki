@@ -64,7 +64,7 @@ Clients - Machine Owners
 
 5.Time maintenance
 
-Identify constraints 
+## Identified constraints 
 
 1.The machine should polish leather shoes only.
 
@@ -74,7 +74,7 @@ Identify constraints
 
 4.The machine should be compact.
 
-Identify functions
+## Identified Functions
 
 1. Sensor operated machine.
 
