@@ -15,8 +15,8 @@ As per the clients need shoe polishing machine is to be prepared which starts to
 
 
 ## LIST OF FUNCTIONS
-![PT](https://user-images.githubusercontent.com/47131073/57317024-c29f1180-7114-11e9-84da-a744fda92811.jpg)
 
+![PT](https://user-images.githubusercontent.com/47131073/57317200-317c6a80-7115-11e9-9888-9c0d62efa264.jpg)
 
 ![flow chart](https://user-images.githubusercontent.com/47130843/57244709-9d4bce00-7056-11e9-9ba9-08a46857208f.PNG)
 
