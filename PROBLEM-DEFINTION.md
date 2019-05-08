@@ -82,9 +82,7 @@ Clients - Machine Owners
 
 3. polish all the sides of the shoe.
 
-4. Notify after the polishing.
-
-5. it should be noise free.
+4. it should be noise free.
 
 ### Problem definition version 1.1
 
